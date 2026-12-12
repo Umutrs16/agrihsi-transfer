@@ -1,0 +1,141 @@
+{
+  "purity_interaction": {
+    "estimate": 0.01749952230472633,
+    "ci95": [
+      0.0007636083026636169,
+      0.05177956674732689
+    ],
+    "excludes_zero": true,
+    "n_boot": 1000,
+    "n_tiles": 34,
+    "n_finite": 1000,
+    "n_high": 1747,
+    "n_other": 66262,
+    "n_exact_boundary": 4,
+    "rule": "30 m purity greater than or equal to 0.9, the same rule as the purity slices"
+  },
+  "equivalence": {
+    "full_year_conditional": {
+      "estimate": -0.00197780800910613,
+      "ci95": [
+        -0.006820427619922286,
+        0.0019075956286662883
+      ],
+      "inside_0_5_pp": false,
+      "inside_1_pp": true,
+      "inside_2_pp": true
+    },
+    "date_limited_conditional": {
+      "estimate": 0.00481508780598261,
+      "ci95": [
+        0.0017981369692945208,
+        0.008683294381261612
+      ],
+      "inside_0_5_pp": false,
+      "inside_1_pp": true,
+      "inside_2_pp": true
+    },
+    "temporal_interaction": {
+      "estimate": 0.00679289581508874,
+      "ci95": [
+        0.0018732269856257902,
+        0.012540262290184028
+      ],
+      "inside_0_5_pp": false,
+      "inside_1_pp": false,
+      "inside_2_pp": true
+    }
+  },
+  "saved_representation": {
+    "pca40_minus_simulated": {
+      "estimate": 0.025502268850663326,
+      "ci95": [
+        0.016277350667169635,
+        0.03834935775295419
+      ],
+      "excludes_zero": true,
+      "n_boot": 1000,
+      "n_tiles": 34,
+      "n": 68009,
+      "wilcoxon": {
+        "n_tiles": 33,
+        "median_delta": 0.018006488380807206,
+        "p_value": 0.0002407424360711082
+      },
+      "macro_f1_left": 0.12371180046963248,
+      "macro_f1_right": 0.09820953161896916
+    },
+    "pca10_minus_simulated": {
+      "estimate": 0.013710843455164004,
+      "ci95": [
+        0.008470524230921116,
+        0.019668981610418936
+      ],
+      "excludes_zero": true,
+      "n_boot": 1000,
+      "n_tiles": 34,
+      "n": 68009,
+      "wilcoxon": {
+        "n_tiles": 33,
+        "median_delta": 0.015167209825473732,
+        "p_value": 0.026108833837104224
+      },
+      "macro_f1_left": 0.11192037507413316,
+      "macro_f1_right": 0.09820953161896916
+    },
+    "pca40_minus_hsi": {
+      "estimate": 0.02187092364110206,
+      "ci95": [
+        0.013732939269474748,
+        0.02967060417131517
+      ],
+      "excludes_zero": true,
+      "n_boot": 1000,
+      "n_tiles": 34,
+      "n": 68009,
+      "wilcoxon": {
+        "n_tiles": 33,
+        "median_delta": 0.019584982105480625,
+        "p_value": 0.0023037468319478957
+      },
+      "macro_f1_left": 0.12371180046963248,
+      "macro_f1_right": 0.10184087682853042
+    },
+    "pca10_minus_hsi": {
+      "estimate": 0.010079498245602739,
+      "ci95": [
+        -0.0006709734785069647,
+        0.015489125264898127
+      ],
+      "excludes_zero": false,
+      "n_boot": 1000,
+      "n_tiles": 34,
+      "n": 68009,
+      "wilcoxon": {
+        "n_tiles": 33,
+        "median_delta": 0.0032047755406376666,
+        "p_value": 0.22419159214876005
+      },
+      "macro_f1_left": 0.11192037507413316,
+      "macro_f1_right": 0.10184087682853042
+    }
+  },
+  "denominator": {
+    "n_segments": 68009,
+    "n_claim_class_segments": 66467,
+    "n_outside_claim": 1542,
+    "n_claim_classes": 22,
+    "macro_f1": "Mean of the 22 claim classes. A class with no reference segments in a resample is omitted from that draw, not entered as zero.",
+    "weighted_f1": "The same 22 classes, weighted by their reference support in the scored segments.",
+    "overall_accuracy": "Share of all scored segments, including segments outside the 22 classes, whose prediction equals the reference label. It is not an area-weighted map accuracy.",
+    "rare_training_class": "A class with fewer than 50 training segments in a fold is absent from that model. Test segments of that class can only be scored incorrect."
+  },
+  "level3_rule": "Segments are connected components of the level-2 label. The level-3 value is the majority level-3 label inside that component. The spectrum is the mean of the same component and is not recomputed on the level-3 subset.",
+  "cloud_archive": {
+    "n_windows": 16344,
+    "max": 0,
+    "n_positive": 0,
+    "statement": "Recomputing segment means with the released cloud mask did not change the retained observations or the estimated spectral gain, because the mask contained no flagged pixels. A mask that is identically zero is not an independent demonstration that every pixel was cloud-free."
+  },
+  "exact_boundary_note": "Four segments have a stored 30 m purity of 0.9. The interaction uses the inclusive threshold, so those four segments are in the high-purity group."
+}

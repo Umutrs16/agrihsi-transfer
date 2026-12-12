@@ -1,0 +1,23 @@
+{
+  "fold": 0,
+  "n_test": 3478,
+  "repeat_unshifted_label_change": 0.0,
+  "repeat_matches_saved": true,
+  "scaled_max_abs_difference": 1.737105435495323e-06,
+  "test_scaled_max_abs_difference": 8.707927099393942e-07,
+  "test_bin_flip_fraction": 7.913437544513086e-06,
+  "hsi_shift_label_change": 0.15152386428982173,
+  "simulated_shift_label_change": 0.19580218516388728,
+  "unshifted_macro_f1": 0.08864046517598959,
+  "shifted_hsi_macro_f1": 0.08482945918932948,
+  "unshifted_oa": 0.21736630247268546,
+  "shifted_hsi_oa": 0.21017826336975273,
+  "unshifted_controlled_gain": -0.0002918276679552134,
+  "shifted_controlled_gain": -0.0017373473360041275,
+  "date_limited_absent_frames_remain_zero": true,
+  "date_limited_shift_label_change": 0.1411730879815986,
+  "date_limited_unshifted_macro_f1": 0.11712130566478171,
+  "date_limited_shifted_macro_f1": 0.11421789587390407,
+  "interpretation": "A second fit of the unshifted model uses the same seed. A uniform shift is removed by the training-fold scaler up to a very small residual, but histogram bin edges still move where values sit on a boundary. The simulated broad bands are rebuilt from the shifted EnMAP cube, so the controlled gain on this fold compares two models that saw the same shift. Absent Sentinel-2 months are set back to zero after the diagnostic shift, so the missing-month code is not itself shifted. None of these shifts is adopted as a correction.",
+  "controlled_gain_change": -0.001445519668048914
+}

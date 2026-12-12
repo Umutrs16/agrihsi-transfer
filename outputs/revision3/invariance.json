@@ -1,0 +1,11 @@
+{
+  "hsi_plus_0p1_exact": false,
+  "s2_year_minus_0p1_exact": false,
+  "s2_known_minus_0p1_exact": false,
+  "hsi_plus_0p1_changed_fraction": 0.15152386428982173,
+  "hsi_plus_0p1_n_changed": 527,
+  "s2_year_minus_0p1_changed_fraction": 0.017538815411155838,
+  "s2_year_minus_0p1_n_changed": 61,
+  "s2_known_minus_0p1_changed_fraction": 0.1411730879815986,
+  "s2_known_minus_0p1_n_changed": 491
+}

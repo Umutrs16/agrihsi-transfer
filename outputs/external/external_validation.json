@@ -1,0 +1,259 @@
+{
+  "source_doi": "10.5281/zenodo.14160887",
+  "enmap": {
+    "definition": "Czech LPIS blocks in 2024 with a complete 224-band EnMAP spectrum. The controlled gain is full spectrum minus a Sentinel-2 simulation of the same spectrum. Folds keep every spectrum from one block together. The conditional gain is not estimated: the table has no joined Sentinel-2 time series, and blocks are not repeated across the two acquisition days.",
+    "year": 2024,
+    "doy": [
+      169,
+      211
+    ],
+    "n_complete_spectra": 14062,
+    "n_after_exact_dedup": 14062,
+    "n": 13491,
+    "n_blocks": 769,
+    "n_blocks_with_two_dates": 1,
+    "reflectance_scale": 10000,
+    "wavelength_max_abs_diff_from_nominal_nm": 0.0,
+    "n_bands": 224,
+    "classes": [
+      "ozim\u00e9 obiloviny",
+      "tr\u00e1vy a p\u00edcniny",
+      "slune\u010dnice (v\u010d. topinamburu)",
+      "kuku\u0159ice",
+      "jarn\u00ed obiloviny",
+      "ozim\u00e1 \u0159epka (v\u010d. \u0159epice)",
+      "luskoviny",
+      "zelenina",
+      "brambory",
+      "\u0159epa"
+    ],
+    "min_parcels": 50,
+    "excluded_names": [
+      "nevyhodnoceno"
+    ],
+    "measured_s2a_coverage": [
+      0.9938334626230758,
+      1.0037174565107525,
+      0.970664306418574,
+      0.9832800397508205,
+      0.9872635856178485,
+      0.9371066102430422,
+      0.9980995184867539,
+      1.069541769137161,
+      0.9979636403888179,
+      1.0000580107010362
+    ],
+    "controlled_s2a": {
+      "estimate": 0.04535467970257229,
+      "ci95": [
+        0.03497056916840248,
+        0.05586051784194866
+      ],
+      "excludes_zero": true,
+      "n_boot": 1000,
+      "n_tiles": 769,
+      "wilcoxon": {
+        "n_tiles": 327,
+        "median_delta": 0.0301175015460729,
+        "p_value": 2.3702755727871216e-10
+      },
+      "n": 13491,
+      "n_groups": 769,
+      "macro_f1_h": 0.49831500896007197,
+      "macro_f1_m": 0.4529603292574997
+    },
+    "controlled_gaussian": {
+      "estimate": 0.05258583081088464,
+      "ci95": [
+        0.041732772788922,
+        0.06345032675080972
+      ],
+      "excludes_zero": true,
+      "n_boot": 1000,
+      "n_tiles": 769,
+      "wilcoxon": {
+        "n_tiles": 327,
+        "median_delta": 0.035332722832722874,
+        "p_value": 8.702748425742704e-14
+      },
+      "n": 13491,
+      "n_groups": 769,
+      "macro_f1_h": 0.49831500896007197,
+      "macro_f1_m": 0.44572917814918733
+    },
+    "date_transfer": {
+      "n_blocks_excluded_for_two_dates": 1,
+      "directions": [
+        {
+          "train_doy": 169,
+          "test_doy": 211,
+          "classes": [
+            0,
+            1,
+            3,
+            4,
+            6,
+            8
+          ],
+          "n_train": 8628,
+          "controlled_s2a": {
+            "estimate": 0.025174841569395867,
+            "ci95": [
+              -1.399562943041146e-06,
+              0.05179859647433968
+            ],
+            "excludes_zero": false,
+            "n_boot": 1000,
+            "n_tiles": 163,
+            "wilcoxon": {
+              "n_tiles": 45,
+              "median_delta": 0.014264264264264304,
+              "p_value": 0.016809850094252586
+            },
+            "n": 1603,
+            "n_groups": 163,
+            "macro_f1_h": 0.3071519614692191,
+            "macro_f1_m": 0.2819771198998232
+          },
+          "controlled_gaussian": {
+            "estimate": 0.016082500481509943,
+            "ci95": [
+              -0.011020474994804132,
+              0.04412153434775237
+            ],
+            "excludes_zero": false,
+            "n_boot": 1000,
+            "n_tiles": 163,
+            "wilcoxon": {
+              "n_tiles": 45,
+              "median_delta": 0.01666666666666672,
+              "p_value": 0.04611552629136516
+            },
+            "n": 1603,
+            "n_groups": 163,
+            "macro_f1_h": 0.3071519614692191,
+            "macro_f1_m": 0.29106946098770914
+          }
+        },
+        {
+          "train_doy": 211,
+          "test_doy": 169,
+          "classes": [
+            0,
+            1,
+            3,
+            4,
+            6,
+            8
+          ],
+          "n_train": 1603,
+          "controlled_s2a": {
+            "estimate": -0.001875992257431791,
+            "ci95": [
+              -0.010130477848460676,
+              0.005964409234922726
+            ],
+            "excludes_zero": false,
+            "n_boot": 1000,
+            "n_tiles": 595,
+            "wilcoxon": {
+              "n_tiles": 251,
+              "median_delta": 0.0,
+              "p_value": 0.3256285369231823
+            },
+            "n": 10466,
+            "n_groups": 595,
+            "macro_f1_h": 0.20104117773674965,
+            "macro_f1_m": 0.20291716999418144
+          },
+          "controlled_gaussian": {
+            "estimate": -0.0070080771811409925,
+            "ci95": [
+              -0.015256741893722921,
+              0.0007131054503387578
+            ],
+            "excludes_zero": false,
+            "n_boot": 1000,
+            "n_tiles": 595,
+            "wilcoxon": {
+              "n_tiles": 251,
+              "median_delta": -0.005952380952380931,
+              "p_value": 0.0184630319668611
+            },
+            "n": 10466,
+            "n_groups": 595,
+            "macro_f1_h": 0.20104117773674965,
+            "macro_f1_m": 0.20804925491789064
+          }
+        }
+      ]
+    },
+    "absolute_macro_f1": {
+      "enmap": 0.49831500896007197,
+      "simulated_s2a": 0.4529603292574997,
+      "simulated_gaussian": 0.44572917814918733
+    }
+  },
+  "prisma_sentinel2": {
+    "definition": "Paired PRISMA and Sentinel-2 spectra from the same public table. The contrast is measured PRISMA minus measured Sentinel-2, not a simulation of one spectrum. The file has no coordinates, so the five folds are stratified random splits and the interval treats spectra as independent.",
+    "n": 257,
+    "n_prisma_bands": 230,
+    "n_sentinel_bands": 9,
+    "prisma_wavelength_nm": [
+      406.993408,
+      2497.115479
+    ],
+    "sentinel_wavelength_nm": [
+      490.0,
+      560.0,
+      665.0,
+      705.0,
+      740.0,
+      783.0,
+      865.0,
+      1610.0,
+      2190.0
+    ],
+    "sentinel_band_names": [
+      "B02",
+      "B03",
+      "B04",
+      "B05",
+      "B06",
+      "B07",
+      "B8A",
+      "B11",
+      "B12"
+    ],
+    "classes": [
+      "2",
+      "252",
+      "433",
+      "91"
+    ],
+    "min_samples": 20,
+    "controlled_measured": {
+      "estimate": -0.06046928837988352,
+      "ci95": [
+        -0.10456026061555852,
+        -0.017697672246062137
+      ],
+      "excludes_zero": true,
+      "n_boot": 1000,
+      "n_tiles": 257,
+      "wilcoxon": {
+        "n_tiles": 0,
+        "median_delta": null,
+        "p_value": null
+      },
+      "n": 257,
+      "n_groups": 257,
+      "macro_f1_h": 0.8713326027248892,
+      "macro_f1_m": 0.9318018911047727
+    },
+    "absolute_macro_f1": {
+      "prisma": 0.8713326027248892,
+      "sentinel2": 0.9318018911047727
+    }
+  }
+}

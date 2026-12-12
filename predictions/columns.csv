@@ -1,0 +1,141 @@
+file,column,description
+french_oof_predictions,segment,Row of the segment in the evaluated set (identical in every French prediction file)
+french_oof_predictions,window,"H2Crop window identifier (EnMAP acquisition, MGRS tile and window offset)"
+french_oof_predictions,enmap_date,EnMAP acquisition date (YYYYMMDD)
+french_oof_predictions,tile,Sentinel-2 MGRS tile
+french_oof_predictions,acquisition_group,"Acquisition-linked group, which is the outer fold (0-4)"
+french_oof_predictions,enmap_year,Year of the EnMAP acquisition
+french_oof_predictions,enmap_month,Month of the EnMAP acquisition
+french_oof_predictions,area_10m_pixels,Segment area in 10 m label pixels
+french_oof_predictions,purity_30m,Area-weighted share of the segment class in the 30 m EnMAP pixels
+french_oof_predictions,label_level2,Reference level-2 class identifier (metadata/class_dictionary.csv)
+french_oof_predictions,label_level3,Reference level-3 class identifier
+french_oof_predictions,previous_year_label_level2,"Level-2 label of the previous year, the input L"
+french_oof_predictions,primary_class,1 for the 22 primary level-2 classes over which macro-F1 is computed
+french_oof_predictions,pred_H,"Out-of-fold prediction (level-2 identifier; -1 = not predicted). Input: Full EnMAP spectrum H, 218 stored bands"
+french_oof_predictions,pred_M_S2A,"Out-of-fold prediction (level-2 identifier; -1 = not predicted). Input: Sentinel-2 bands simulated from H with the measured Sentinel-2A response, M"
+french_oof_predictions,pred_M_S2B,Out-of-fold prediction (level-2 identifier; -1 = not predicted). Input: Simulation with the measured Sentinel-2B response
+french_oof_predictions,pred_M_Gaussian,Out-of-fold prediction (level-2 identifier; -1 = not predicted). Input: Simulation with Gaussian responses
+french_oof_predictions,pred_H_without_water_regions,Out-of-fold prediction (level-2 identifier; -1 = not predicted). Input: H without bands at 1340-1460 nm and 1790-1960 nm
+french_oof_predictions,pred_Tannual,Out-of-fold prediction (level-2 identifier; -1 = not predicted). Input: Annual Sentinel-2 series T^annual (twelve monthly composites)
+french_oof_predictions,pred_Tannual_plus_M,Out-of-fold prediction (level-2 identifier; -1 = not predicted). Input: T^annual + M
+french_oof_predictions,pred_Tannual_plus_H,Out-of-fold prediction (level-2 identifier; -1 = not predicted). Input: T^annual + H
+french_oof_predictions,pred_Tlim,Out-of-fold prediction (level-2 identifier; -1 = not predicted). Input: Date-limited series T^lim (composites dated on or before the EnMAP date)
+french_oof_predictions,pred_Tlim_plus_M,Out-of-fold prediction (level-2 identifier; -1 = not predicted). Input: T^lim + M
+french_oof_predictions,pred_Tlim_plus_H,Out-of-fold prediction (level-2 identifier; -1 = not predicted). Input: T^lim + H
+french_oof_predictions,pred_Tcomp,Out-of-fold prediction (level-2 identifier; -1 = not predicted). Input: Completed-month series T^comp (months completed before the EnMAP month)
+french_oof_predictions,pred_Tcomp_plus_M,Out-of-fold prediction (level-2 identifier; -1 = not predicted). Input: T^comp + M
+french_oof_predictions,pred_Tcomp_plus_H,Out-of-fold prediction (level-2 identifier; -1 = not predicted). Input: T^comp + H
+french_oof_predictions,pred_T03,Out-of-fold prediction (level-2 identifier; -1 = not predicted). Input: Retrospective series T_m ending in month 3
+french_oof_predictions,pred_T03_plus_M,"Out-of-fold prediction (level-2 identifier; -1 = not predicted). Input: T_m + M, series ending in month 3"
+french_oof_predictions,pred_T03_plus_H,"Out-of-fold prediction (level-2 identifier; -1 = not predicted). Input: T_m + H, series ending in month 3"
+french_oof_predictions,pred_T06,Out-of-fold prediction (level-2 identifier; -1 = not predicted). Input: Retrospective series T_m ending in month 6
+french_oof_predictions,pred_T06_plus_M,"Out-of-fold prediction (level-2 identifier; -1 = not predicted). Input: T_m + M, series ending in month 6"
+french_oof_predictions,pred_T06_plus_H,"Out-of-fold prediction (level-2 identifier; -1 = not predicted). Input: T_m + H, series ending in month 6"
+french_oof_predictions,pred_T08,Out-of-fold prediction (level-2 identifier; -1 = not predicted). Input: Retrospective series T_m ending in month 8
+french_oof_predictions,pred_T08_plus_M,"Out-of-fold prediction (level-2 identifier; -1 = not predicted). Input: T_m + M, series ending in month 8"
+french_oof_predictions,pred_T08_plus_H,"Out-of-fold prediction (level-2 identifier; -1 = not predicted). Input: T_m + H, series ending in month 8"
+french_oof_predictions,pred_T10,Out-of-fold prediction (level-2 identifier; -1 = not predicted). Input: Retrospective series T_m ending in month 10
+french_oof_predictions,pred_T10_plus_M,"Out-of-fold prediction (level-2 identifier; -1 = not predicted). Input: T_m + M, series ending in month 10"
+french_oof_predictions,pred_T10_plus_H,"Out-of-fold prediction (level-2 identifier; -1 = not predicted). Input: T_m + H, series ending in month 10"
+french_oof_predictions,pred_T12,Out-of-fold prediction (level-2 identifier; -1 = not predicted). Input: Retrospective series T_m ending in month 12
+french_oof_predictions,pred_T12_plus_M,"Out-of-fold prediction (level-2 identifier; -1 = not predicted). Input: T_m + M, series ending in month 12"
+french_oof_predictions,pred_T12_plus_H,"Out-of-fold prediction (level-2 identifier; -1 = not predicted). Input: T_m + H, series ending in month 12"
+french_oof_predictions,pred_L,Out-of-fold prediction (level-2 identifier; -1 = not predicted). Input: Previous-year level-2 label L (indicator variables)
+french_oof_predictions,pred_L_plus_H,Out-of-fold prediction (level-2 identifier; -1 = not predicted). Input: L + H
+french_oof_predictions,pred_L_plus_Tannual,Out-of-fold prediction (level-2 identifier; -1 = not predicted). Input: L + T^annual
+french_oof_predictions,pred_L_plus_Tannual_plus_M,Out-of-fold prediction (level-2 identifier; -1 = not predicted). Input: L + T^annual + M
+french_oof_predictions,pred_L_plus_Tannual_plus_H,Out-of-fold prediction (level-2 identifier; -1 = not predicted). Input: L + T^annual + H
+french_oof_predictions,pred_L_plus_Tannual_plus_P40,Out-of-fold prediction (level-2 identifier; -1 = not predicted). Input: L + T^annual + P_40(H)
+french_oof_predictions,pred_L_plus_Tlim_plus_M,Out-of-fold prediction (level-2 identifier; -1 = not predicted). Input: L + T^lim + M
+french_oof_predictions,pred_L_plus_Tlim_plus_H,Out-of-fold prediction (level-2 identifier; -1 = not predicted). Input: L + T^lim + H
+french_oof_predictions,pred_P10,"Out-of-fold prediction (level-2 identifier; -1 = not predicted). Input: First 10 principal components of H, P_10(H), fitted in the training fold"
+french_oof_predictions,pred_P20,"Out-of-fold prediction (level-2 identifier; -1 = not predicted). Input: First 20 principal components of H, P_20(H), fitted in the training fold"
+french_oof_predictions,pred_P40,"Out-of-fold prediction (level-2 identifier; -1 = not predicted). Input: First 40 principal components of H, P_40(H), fitted in the training fold"
+french_oof_predictions,pred_bins10,Out-of-fold prediction (level-2 identifier; -1 = not predicted). Input: H averaged over 10 contiguous groups of stored bands
+french_oof_predictions,pred_bins20,Out-of-fold prediction (level-2 identifier; -1 = not predicted). Input: H averaged over 20 contiguous groups of stored bands
+french_oof_predictions,pred_bins40,Out-of-fold prediction (level-2 identifier; -1 = not predicted). Input: H averaged over 40 contiguous groups of stored bands
+french_oof_predictions,pred_bins80,Out-of-fold prediction (level-2 identifier; -1 = not predicted). Input: H averaged over 80 contiguous groups of stored bands
+french_oof_predictions,pred_bins120,Out-of-fold prediction (level-2 identifier; -1 = not predicted). Input: H averaged over 120 contiguous groups of stored bands
+french_oof_predictions,pred_select10,Out-of-fold prediction (level-2 identifier; -1 = not predicted). Input: 10 bands of H with the largest ANOVA F statistic in the training fold
+french_oof_predictions,pred_select20,Out-of-fold prediction (level-2 identifier; -1 = not predicted). Input: 20 bands of H with the largest ANOVA F statistic in the training fold
+french_oof_predictions,pred_select40,Out-of-fold prediction (level-2 identifier; -1 = not predicted). Input: 40 bands of H with the largest ANOVA F statistic in the training fold
+french_oof_predictions,pred_Tannual_plus_P10,Out-of-fold prediction (level-2 identifier; -1 = not predicted). Input: T^annual + P_10(H)
+french_oof_predictions,pred_Tannual_plus_P40,Out-of-fold prediction (level-2 identifier; -1 = not predicted). Input: T^annual + P_40(H)
+french_oof_predictions,pred_Tannual_plus_Pk,"Out-of-fold prediction (level-2 identifier; -1 = not predicted). Input: T^annual + P_k(H), k chosen from 10, 20 and 40 in each training fold"
+french_oof_predictions,pred_Tlim_plus_P40,Out-of-fold prediction (level-2 identifier; -1 = not predicted). Input: T^lim + P_40(H)
+french_oof_predictions,pred_H_60m,Out-of-fold prediction (level-2 identifier; -1 = not predicted). Input: H aggregated to 60 m pixels
+french_oof_predictions,pred_M_60m,Out-of-fold prediction (level-2 identifier; -1 = not predicted). Input: M aggregated to 60 m pixels
+french_oof_predictions,pred_H_120m,Out-of-fold prediction (level-2 identifier; -1 = not predicted). Input: H aggregated to 120 m pixels
+french_oof_predictions,pred_M_120m,Out-of-fold prediction (level-2 identifier; -1 = not predicted). Input: M aggregated to 120 m pixels
+french_oof_predictions,pred_H_240m,Out-of-fold prediction (level-2 identifier; -1 = not predicted). Input: H aggregated to 240 m pixels
+french_oof_predictions,pred_M_240m,Out-of-fold prediction (level-2 identifier; -1 = not predicted). Input: M aggregated to 240 m pixels
+french_oof_predictions,pred_level3_H,Out-of-fold prediction (level-2 identifier; -1 = not predicted). Input: Level-3 model with H (level-3 identifiers)
+french_oof_predictions,pred_level3_M,Out-of-fold prediction (level-2 identifier; -1 = not predicted). Input: Level-3 model with M (level-3 identifiers)
+french_oof_predictions,pred_RF_H,"Out-of-fold prediction (level-2 identifier; -1 = not predicted). Input: Random forest, H"
+french_oof_predictions,pred_RF_M,"Out-of-fold prediction (level-2 identifier; -1 = not predicted). Input: Random forest, M"
+french_oof_predictions,pred_LR_H,"Out-of-fold prediction (level-2 identifier; -1 = not predicted). Input: Multinomial logistic regression, H"
+french_oof_predictions,pred_LR_M,"Out-of-fold prediction (level-2 identifier; -1 = not predicted). Input: Multinomial logistic regression, M"
+french_oof_predictions,pred_HGBES_H,Out-of-fold prediction (level-2 identifier; -1 = not predicted). Input: Gradient boosting with early stopping; input H
+french_oof_predictions,pred_HGBES_M,Out-of-fold prediction (level-2 identifier; -1 = not predicted). Input: Gradient boosting with early stopping; input M
+french_oof_predictions,pred_HGBES_Tannual,Out-of-fold prediction (level-2 identifier; -1 = not predicted). Input: Gradient boosting with early stopping; input Tannual
+french_oof_predictions,pred_HGBES_Tannual_plus_M,Out-of-fold prediction (level-2 identifier; -1 = not predicted). Input: Gradient boosting with early stopping; input Tannual + M
+french_oof_predictions,pred_HGBES_Tannual_plus_H,Out-of-fold prediction (level-2 identifier; -1 = not predicted). Input: Gradient boosting with early stopping; input Tannual + H
+french_oof_predictions,pred_HGBES_Tlim_plus_M,Out-of-fold prediction (level-2 identifier; -1 = not predicted). Input: Gradient boosting with early stopping; input Tlim + M
+french_oof_predictions,pred_HGBES_Tlim_plus_H,Out-of-fold prediction (level-2 identifier; -1 = not predicted). Input: Gradient boosting with early stopping; input Tlim + H
+french_oof_predictions,pred_CatBoost_H,Out-of-fold prediction (level-2 identifier; -1 = not predicted). Input: CatBoost with early stopping; input H
+french_oof_predictions,pred_CatBoost_M,Out-of-fold prediction (level-2 identifier; -1 = not predicted). Input: CatBoost with early stopping; input M
+french_oof_predictions,pred_CatBoost_Tannual,Out-of-fold prediction (level-2 identifier; -1 = not predicted). Input: CatBoost with early stopping; input Tannual
+french_oof_predictions,pred_CatBoost_Tannual_plus_M,Out-of-fold prediction (level-2 identifier; -1 = not predicted). Input: CatBoost with early stopping; input Tannual + M
+french_oof_predictions,pred_CatBoost_Tannual_plus_H,Out-of-fold prediction (level-2 identifier; -1 = not predicted). Input: CatBoost with early stopping; input Tannual + H
+french_oof_predictions,pred_CatBoost_Tlim_plus_M,Out-of-fold prediction (level-2 identifier; -1 = not predicted). Input: CatBoost with early stopping; input Tlim + M
+french_oof_predictions,pred_CatBoost_Tlim_plus_H,Out-of-fold prediction (level-2 identifier; -1 = not predicted). Input: CatBoost with early stopping; input Tlim + H
+french_oof_predictions,pred_M_W2,Out-of-fold prediction (level-2 identifier; -1 = not predicted). Input: M under wavelength assignment W2
+french_oof_predictions,pred_Tannual_plus_M_W2,Out-of-fold prediction (level-2 identifier; -1 = not predicted). Input: T^annual + M under W2
+french_oof_predictions,pred_Tlim_plus_M_W2,Out-of-fold prediction (level-2 identifier; -1 = not predicted). Input: T^lim + M under W2
+french_oof_predictions,pred_M_W3,Out-of-fold prediction (level-2 identifier; -1 = not predicted). Input: M under wavelength assignment W3
+french_oof_predictions,pred_Tannual_plus_M_W3,Out-of-fold prediction (level-2 identifier; -1 = not predicted). Input: T^annual + M under W3
+french_oof_predictions,pred_Tlim_plus_M_W3,Out-of-fold prediction (level-2 identifier; -1 = not predicted). Input: T^lim + M under W3
+french_oof_predictions,pred_M_W4,Out-of-fold prediction (level-2 identifier; -1 = not predicted). Input: M under wavelength assignment W4
+french_oof_predictions,pred_Tannual_plus_M_W4,Out-of-fold prediction (level-2 identifier; -1 = not predicted). Input: T^annual + M under W4
+french_oof_predictions,pred_Tlim_plus_M_W4,Out-of-fold prediction (level-2 identifier; -1 = not predicted). Input: T^lim + M under W4
+french_oof_predictions,pred_M_W5,Out-of-fold prediction (level-2 identifier; -1 = not predicted). Input: M under wavelength assignment W5
+french_oof_predictions,pred_Tannual_plus_M_W5,Out-of-fold prediction (level-2 identifier; -1 = not predicted). Input: T^annual + M under W5
+french_oof_predictions,pred_Tlim_plus_M_W5,Out-of-fold prediction (level-2 identifier; -1 = not predicted). Input: T^lim + M under W5
+french_oof_predictions,pred_M_W6,Out-of-fold prediction (level-2 identifier; -1 = not predicted). Input: M under wavelength assignment W6
+french_oof_predictions,pred_Tannual_plus_M_W6,Out-of-fold prediction (level-2 identifier; -1 = not predicted). Input: T^annual + M under W6
+french_oof_predictions,pred_Tlim_plus_M_W6,Out-of-fold prediction (level-2 identifier; -1 = not predicted). Input: T^lim + M under W6
+french_oof_predictions,pred_M_W7,Out-of-fold prediction (level-2 identifier; -1 = not predicted). Input: M under wavelength assignment W7
+french_oof_predictions,pred_Tannual_plus_M_W7,Out-of-fold prediction (level-2 identifier; -1 = not predicted). Input: T^annual + M under W7
+french_oof_predictions,pred_Tlim_plus_M_W7,Out-of-fold prediction (level-2 identifier; -1 = not predicted). Input: T^lim + M under W7
+french_oof_predictions,pred_M_W8,Out-of-fold prediction (level-2 identifier; -1 = not predicted). Input: M under wavelength assignment W8 (one-based reading of bands 130-135)
+french_oof_predictions,pred_Tannual_plus_M_W8,Out-of-fold prediction (level-2 identifier; -1 = not predicted). Input: T^annual + M under W8
+french_oof_predictions,pred_Tlim_plus_M_W8,Out-of-fold prediction (level-2 identifier; -1 = not predicted). Input: T^lim + M under W8
+french_oof_predictions,pred_H_shift,Out-of-fold prediction (level-2 identifier; -1 = not predicted). Input: H with 0.1 added to every band (diagnostic)
+french_oof_predictions,pred_M_shift,Out-of-fold prediction (level-2 identifier; -1 = not predicted). Input: M simulated from the shifted H
+french_oof_predictions,pred_Tannual_plus_H_shift,Out-of-fold prediction (level-2 identifier; -1 = not predicted). Input: T^annual + shifted H
+french_oof_predictions,pred_Tannual_plus_M_shift,Out-of-fold prediction (level-2 identifier; -1 = not predicted). Input: T^annual + M of the shifted H
+french_oof_predictions,pred_Tlim_plus_H_shift,Out-of-fold prediction (level-2 identifier; -1 = not predicted). Input: T^lim + shifted H
+french_oof_predictions,pred_Tlim_plus_M_shift,Out-of-fold prediction (level-2 identifier; -1 = not predicted). Input: T^lim + M of the shifted H
+french_oof_predictions,pred_H_without_group3,"Out-of-fold prediction (level-2 identifier; -1 = not predicted). Input: H, models trained without acquisition group 3 (-1 in group 3)"
+french_oof_predictions,pred_M_without_group3,"Out-of-fold prediction (level-2 identifier; -1 = not predicted). Input: M, models trained without group 3"
+french_oof_predictions,pred_Tannual_without_group3,"Out-of-fold prediction (level-2 identifier; -1 = not predicted). Input: T^annual, models trained without group 3"
+french_oof_predictions,pred_Tannual_plus_M_without_group3,"Out-of-fold prediction (level-2 identifier; -1 = not predicted). Input: T^annual + M, models trained without group 3"
+french_oof_predictions,pred_Tannual_plus_H_without_group3,"Out-of-fold prediction (level-2 identifier; -1 = not predicted). Input: T^annual + H, models trained without group 3"
+common_test_predictions,segment,Row in french_oof_predictions
+common_test_predictions,tile,Sentinel-2 tile (five original test tiles)
+common_test_predictions,label_level2,Reference level-2 class
+common_test_predictions,primary_class,1 for the 22 primary classes
+common_test_predictions,A_H / A_M_Gaussian,"Protocol A: trained on every segment of the original training tiles, overlapping windows included"
+common_test_predictions,B_H / B_M_Gaussian,Protocol B: trained on the non-overlapping segments of those tiles
+common_test_predictions,C_H / C_M_Gaussian,"Protocol C: acquisition-blocked out-of-fold predictions, Gaussian response"
+common_test_predictions,D_H / D_M_S2A,"Protocol D: acquisition-blocked out-of-fold predictions, measured Sentinel-2A response"
+czech_predictions,record,Row of the spectrum in the evaluated Czech set
+czech_predictions,source_data_row,"Data row in 03_Plodiny2023_2024_EnMAP.csv, header excluded"
+czech_predictions,land_user_ID_UZ,LPIS land-user identifier used to group the folds
+czech_predictions,crop_group_SAMAS / crop_group,Reference crop group (SAMAS name and English name)
+czech_predictions,doy / date,EnMAP acquisition day of year and date
+czech_predictions,fold,Land-user-grouped fold (0-4); both dates in training
+czech_predictions,pred_H / pred_M_S2A / pred_M_Gaussian,Predictions of the five-fold evaluation
+czech_predictions,date_withheld_evaluation,Date-withheld evaluation in which the spectrum is a test case (empty when it is not)
+czech_predictions,date_withheld_pred_*,Predictions of that date-withheld evaluation

@@ -1,0 +1,53 @@
+section,quantity,definition,estimate_pp,ci95_low_pp,ci95_high_pp,interval_excludes_zero,macro_f1_A,macro_f1_B,n_evaluated,n_resampling_units,resampling_unit,wilcoxon_median_pp,wilcoxon_p,wilcoxon_units,reported_in
+Single EnMAP date,"G_spectral, measured Sentinel-2A",F(H) - F(M),0.3631,-0.1597,1.5057,no,0.101841,0.098210,68009,34,tile,0.8909,0.1503,33,Table 2; Fig. 3
+Single EnMAP date,"G_spectral, measured Sentinel-2B",F(H) - F(M_S2B),0.5813,-0.0506,1.8453,no,0.101841,0.096028,68009,34,tile,0.9213,0.04077,33,Table 2
+Single EnMAP date,"G_spectral, Gaussian response",F(H) - F(M_Gaussian),0.7406,0.1392,1.9999,yes,0.101841,0.094435,68009,34,tile,1.2875,0.003289,33,Table 2
+Annual series,G_view(T^annual),F(T + M) - F(T),-0.1278,-0.4727,0.2102,no,0.160952,0.162230,68009,34,tile,0.0580,0.9719,33,Table 2; Fig. 4
+Annual series,G_conditional(T^annual),F(T + H) - F(T + M),-0.1978,-0.6820,0.1908,no,0.158974,0.160952,68009,34,tile,-0.3801,0.3215,33,Table 2; Fig. 4
+Annual series,G_total(T^annual),F(T + H) - F(T),-0.3256,-0.7619,0.0696,no,0.158974,0.162230,68009,34,tile,-0.2923,0.3862,33,Table 2; Fig. 4
+Date-limited series,G_view(T^lim),F(T + M) - F(T),0.8130,0.1322,1.3367,yes,0.115227,0.107096,68009,34,tile,0.3871,0.1007,33,Table 2; Fig. 4
+Date-limited series,G_conditional(T^lim),F(T + H) - F(T + M),0.4815,0.1798,0.8683,yes,0.120042,0.115227,68009,34,tile,0.1157,0.7914,33,Table 2; Fig. 4
+Date-limited series,G_total(T^lim),F(T + H) - F(T),1.2945,0.5651,1.8484,yes,0.120042,0.107096,68009,34,tile,0.6169,0.16,33,Table 2; Fig. 4
+Completed-month series,G_view(T^comp),F(T + M) - F(T),1.4854,0.8728,1.7866,yes,0.113701,0.098848,68009,34,tile,0.5161,0.1495,33,Table 2; Fig. 4
+Completed-month series,G_conditional(T^comp),F(T + H) - F(T + M),0.5889,0.2915,1.0511,yes,0.119590,0.113701,68009,34,tile,0.9775,0.0007033,33,Table 2; Fig. 4
+Completed-month series,G_total(T^comp),F(T + H) - F(T),2.0743,1.4403,2.5135,yes,0.119590,0.098848,68009,34,tile,1.3120,0.0004383,33,Table 2; Fig. 4
+Common test set,"G_spectral, protocol A","five-tile holdout, overlapping windows",4.2158,2.0616,8.3102,yes,0.198479,0.156321,5791,5,tile,,,,Table 2; Fig. 3
+Common test set,"G_spectral, protocol B","five-tile holdout, non-overlapping windows",5.4972,3.7021,6.9491,yes,0.217539,0.162566,5791,5,tile,,,,Table 2; Fig. 3
+Common test set,"G_spectral, protocol C","acquisition-blocked, Gaussian response",1.8100,0.9905,2.2591,yes,0.128627,0.110527,5791,5,tile,,,,Table 2; Fig. 3
+Common test set,"G_spectral, protocol D","acquisition-blocked, measured Sentinel-2A",1.4064,-0.4482,1.9859,no,0.128627,0.114562,5791,5,tile,,,,Table 2; Fig. 3
+Common test set,C - B,change of evaluation design,-3.6872,-4.8053,-1.9087,yes,,,5791,5,tile,,,,Table 2
+Common test set,D - C,change of response function,-0.4036,-2.2654,0.4176,no,,,5791,5,tile,,,,Table 2
+Representation,P_40(H) - M,"F(P_40(H)) - F(M), single date",2.5502,1.6277,3.8349,yes,0.123712,0.098210,68009,34,tile,1.8006,0.0002407,33,Table 3; Fig. 5
+Representation,P_40(H) - H,"F(P_40(H)) - F(H), single date",2.1871,1.3733,2.9671,yes,0.123712,0.101841,68009,34,tile,1.9585,0.002304,33,Table 3
+Representation,P_10(H) - M,"F(P_10(H)) - F(M), single date",1.3711,0.8471,1.9669,yes,0.111920,0.098210,68009,34,tile,1.5167,0.02611,33,Table 3
+Representation,P_10(H) - H,"F(P_10(H)) - F(H), single date",1.0079,-0.0671,1.5489,no,0.111920,0.101841,68009,34,tile,0.3205,0.2242,33,Table 3
+Representation,G_40(T^annual),F(T + P_40(H)) - F(T + M),0.8818,-0.1169,1.8888,no,0.169771,0.160952,68009,34,tile,0.4085,0.1768,33,Table 3; Fig. 5
+Representation,G_10(T^annual),F(T + P_10(H)) - F(T + M),0.5976,-0.1744,1.3473,no,0.166929,0.160952,68009,34,tile,0.9786,0.02412,33,Table 3
+Representation,G_k(T^annual),k selected in the training folds,0.7477,-0.1528,1.7888,no,0.168429,0.160952,68009,34,tile,0.4085,0.4909,33,Table 3
+Representation,D_40(T^annual),F(T + P_40(H)) - F(T + H),1.0796,0.2255,1.9895,yes,0.169771,0.158974,68009,34,tile,0.3845,0.07371,33,Table 3
+Representation,G_40(T^lim),F(T^lim + P_40(H)) - F(T^lim + M),1.9206,1.3017,2.7287,yes,0.134433,0.115227,68009,34,tile,1.5665,0.02791,33,Table 3; Fig. 5
+Representation,D_40(T^lim),F(T^lim + P_40(H)) - F(T^lim + H),1.4391,0.8509,2.2763,yes,0.134433,0.120042,68009,34,tile,1.0655,0.00273,33,Table 3
+Temporal interaction,I_H,G_conditional(T^lim) - G_conditional(T^annual),0.6793,0.1873,1.2540,yes,,,,34,tile,0.6363,0.396,33,Table 3; Fig. 4
+Temporal interaction,I_40,G_40(T^lim) - G_40(T^annual),1.0388,0.3422,1.9778,yes,,,68009,34,tile,,,,Table 3; Fig. 5
+Crop history,F(L + T + H) - F(L + T),previous-year label in the input,0.1870,-0.5946,0.7560,no,0.365212,0.363342,68009,34,tile,-0.2282,0.5566,33,Table 3; Fig. 7
+Crop history,F(L + T + H) - F(L + T + M),,-0.0245,-0.8036,0.5796,no,0.365212,0.365457,68009,34,tile,0.1088,0.8934,33,Table 3
+Crop history,F(L + T^lim + H) - F(L + T^lim + M),,0.1458,-0.2176,0.5739,no,0.343164,0.341706,68009,34,tile,0.5234,0.2103,33,Table 3
+Crop history,F(L + T + P_40(H)) - F(L + T + M),,0.8762,-0.1018,1.5899,no,0.374219,0.365457,68009,34,tile,0.7059,0.1179,33,Table 3
+Crop history,"G_spectral, unchanged level-2 label",47528 segments,-0.0622,-0.6674,1.2459,no,,,47528,34,tile,1.4690,0.009737,31,Table 3; Fig. 7
+Crop history,"G_spectral, changed level-2 label",19825 segments,1.0136,0.5796,1.3667,yes,,,19825,33,tile,1.0720,0.05181,32,Table 3; Fig. 7
+Crop history,Changed - unchanged,,1.0758,-0.4235,1.8119,no,,,19825,34,tile,,,,Table 3
+Spatial support,G_spectral at 30 m,aggregated pixels,0.3631,-0.1597,1.5057,no,0.101841,0.098210,68009,34,tile,0.8909,0.1503,33,Fig. 6
+Spatial support,G_spectral at 60 m,aggregated pixels,0.5811,0.0273,1.5536,yes,0.097160,0.091349,68009,34,tile,0.6844,0.09837,33,Fig. 6
+Spatial support,G_spectral at 120 m,aggregated pixels,0.6886,-0.0104,1.9670,no,0.085616,0.078729,68009,34,tile,1.3348,0.001713,33,Fig. 6
+Spatial support,G_spectral at 240 m,aggregated pixels,0.1373,-0.4481,1.3117,no,0.065242,0.063869,68009,34,tile,0.9092,0.003289,33,Fig. 6
+Spatial support,"G_spectral, purity < 0.5",5788 segments,0.3433,-0.3099,1.0898,no,,,5788,31,tile,1.5003,0.126,29,Fig. 6
+Spatial support,"G_spectral, purity 0.5-0.7",26710 segments,0.2087,-0.2208,1.1901,no,,,26710,34,tile,1.0027,0.09416,31,Fig. 6
+Spatial support,"G_spectral, purity 0.7-0.9",33764 segments,0.2687,-0.4829,1.5547,no,,,33764,34,tile,1.7203,0.007111,30,Fig. 6
+Spatial support,"G_spectral, purity >= 0.9",1747 segments,2.1024,0.7065,5.8414,yes,,,1747,29,tile,4.6587,0.1375,22,Fig. 6
+Spatial support,Purity >= 0.9 minus the rest,,1.7500,0.0764,5.1780,yes,,,,34,tile,,,,Fig. 6
+Czech replication,"G_spectral, measured Sentinel-2A",both dates in training,4.5355,3.4971,5.5861,yes,0.498315,0.452960,13491,769,land user,3.0118,2.37e-10,327,Table 4; Fig. 8
+Czech replication,"G_spectral, Gaussian response",both dates in training,5.2586,4.1733,6.3450,yes,0.498315,0.445729,13491,769,land user,3.5333,8.703e-14,327,Table 4; Fig. 8
+Czech replication,"G_spectral, measured Sentinel-2A","train 17 June, test 29 July",2.5175,-0.0001,5.1799,no,0.307152,0.281977,1603,163,land user,1.4264,0.01681,45,Table 4; Fig. 8
+Czech replication,"G_spectral, Gaussian response","train 17 June, test 29 July",1.6083,-1.1020,4.4122,no,0.307152,0.291069,1603,163,land user,1.6667,0.04612,45,Table 4; Fig. 8
+Czech replication,"G_spectral, measured Sentinel-2A","train 29 July, test 17 June",-0.1876,-1.0130,0.5964,no,0.201041,0.202917,10466,595,land user,0.0000,0.3256,251,Table 4; Fig. 8
+Czech replication,"G_spectral, Gaussian response","train 29 July, test 17 June",-0.7008,-1.5257,0.0713,no,0.201041,0.208049,10466,595,land user,-0.5952,0.01846,251,Table 4; Fig. 8

@@ -1,0 +1,8 @@
+{
+  "source": "https://raw.githubusercontent.com/dlr-eoc/ukis-data-tutorials/main/enmap/enmap_datasets.ipynb",
+  "description": "Nominal EnMAP L2A band centres and FWHM taken from the first STAC eo:bands list in the public DLR ukis EnMAP tutorial. They are not the per-scene metadata of H2Crop.",
+  "gain_reflectance_per_dn": 0.0001,
+  "n_bands": 224,
+  "first_center_nm": 418.416,
+  "last_center_nm": 2445.3
+}

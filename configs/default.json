@@ -1,0 +1,12 @@
+{
+  "primary_level": 2,
+  "min_train_class": 50,
+  "max_per_class": 2500,
+  "hgb_max_iter": 60,
+  "n_boot": 1000,
+  "expected_h5_files": 16344,
+  "h5_sha256": "842f11afc5c178352b9267a9cd9f80458666fafd62f416dde662fd669eec30f4",
+  "label_parcels_sha256": "8a0b2afa0d89f382283acd3dc83f78bbf9f255b38c778d187c75fdf338fbce1f",
+  "prior_parcels_sha256": "3dbfe2f2b4c9598322af618003ad223b0f987b9d30e412a22d42c0fe196682de",
+  "h5_url": "https://glass.hku.hk/casual/H2Crop/h5_data.7z"
+}

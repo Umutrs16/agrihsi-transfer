@@ -1,0 +1,100 @@
+section,quantity,definition,estimate_pp,ci95_low_pp,ci95_high_pp,interval_excludes_zero,macro_f1_A,macro_f1_B,n_evaluated,n_resampling_units,resampling_unit,wilcoxon_median_pp,wilcoxon_p,wilcoxon_units,reported_in
+Classifier,Primary gradient boosting: G_spectral,,0.3631,-0.1597,1.5057,no,,,68009,34,tile,0.8909,0.1503,33,Table S11
+Classifier,Primary gradient boosting: G_conditional(T^annual),,-0.1978,-0.6820,0.1908,no,,,68009,34,tile,-0.3801,0.3215,33,Table S11
+Classifier,Primary gradient boosting: G_total(T^annual),,-0.3256,-0.7619,0.0696,no,,,68009,34,tile,-0.2923,0.3862,33,Table S11
+Classifier,Primary gradient boosting: G_conditional(T^lim),,0.4815,0.1798,0.8683,yes,,,68009,34,tile,0.1157,0.7914,33,Table S11
+Classifier,Gradient boosting with early stopping: G_spectral,,0.4277,-0.0946,1.4966,no,0.101776,0.097499,68009,34,tile,0.9068,0.002929,33,Table S11
+Classifier,Gradient boosting with early stopping: G_conditional(T^annual),,-0.1797,-0.7092,0.2307,no,0.156489,0.158286,68009,34,tile,-0.4469,0.2565,33,Table S11
+Classifier,Gradient boosting with early stopping: G_total(T^annual),,-0.1143,-0.6038,0.2772,no,0.156489,0.157632,68009,34,tile,-0.4704,0.2798,33,Table S11
+Classifier,Gradient boosting with early stopping: G_conditional(T^lim),,0.8905,0.5141,1.2954,yes,0.121549,0.112644,68009,34,tile,0.3796,0.5021,33,Table S11
+Classifier,CatBoost with early stopping: G_spectral,,0.5548,0.2082,0.8685,yes,0.098736,0.093188,68009,34,tile,0.4736,0.04746,33,Table S11
+Classifier,CatBoost with early stopping: G_conditional(T^annual),,-0.3011,-0.7834,0.1286,no,0.155484,0.158495,68009,34,tile,-0.0735,0.7778,33,Table S11
+Classifier,CatBoost with early stopping: G_total(T^annual),,-0.1258,-0.6378,0.3429,no,0.155484,0.156742,68009,34,tile,0.0928,0.8462,33,Table S11
+Classifier,CatBoost with early stopping: G_conditional(T^lim),,0.1362,-0.2564,0.7317,no,0.116660,0.115298,68009,34,tile,0.4436,0.06257,33,Table S11
+Wavelength assignment,W1: G_spectral,Bands nearest both water-vapour windows (primary assignment),0.3631,-0.1597,1.5057,no,0.101841,0.098210,68009,34,tile,0.8909,0.1503,33,Table S10
+Wavelength assignment,W1: G_conditional(T^annual),Bands nearest both water-vapour windows (primary assignment),-0.1978,-0.6820,0.1908,no,0.158974,0.160952,68009,34,tile,-0.3801,0.3215,33,Table S10
+Wavelength assignment,W1: G_conditional(T^lim),Bands nearest both water-vapour windows (primary assignment),0.4815,0.1798,0.8683,yes,0.120042,0.115227,68009,34,tile,0.1157,0.7914,33,Table S10
+Wavelength assignment,W2: G_spectral,Bands nearest 1400 nm (identical to W1),0.3631,-0.1597,1.5057,no,0.101841,0.098210,68009,34,tile,0.8909,0.1503,33,Table S10
+Wavelength assignment,W2: G_conditional(T^annual),Bands nearest 1400 nm (identical to W1),-0.1978,-0.6820,0.1908,no,0.158974,0.160952,68009,34,tile,-0.3801,0.3215,33,Table S10
+Wavelength assignment,W2: G_conditional(T^lim),Bands nearest 1400 nm (identical to W1),0.4815,0.1798,0.8683,yes,0.120042,0.115227,68009,34,tile,0.1157,0.7914,33,Table S10
+Wavelength assignment,W3: G_spectral,Bands nearest 1900 nm,0.2523,-0.2860,1.4197,no,0.101841,0.099318,68009,34,tile,0.3158,0.07841,33,Table S10
+Wavelength assignment,W3: G_conditional(T^annual),Bands nearest 1900 nm,0.2147,-0.1883,0.5411,no,0.158974,0.156828,68009,34,tile,0.0883,0.396,33,Table S10
+Wavelength assignment,W3: G_conditional(T^lim),Bands nearest 1900 nm,0.3353,-0.0826,0.8041,no,0.120042,0.116689,68009,34,tile,0.3042,0.2276,33,Table S10
+Wavelength assignment,W4: G_spectral,Alternate bands in the spectrometer overlap,0.4167,-0.1344,1.6849,no,0.101841,0.097674,68009,34,tile,0.7994,0.06187,33,Table S10
+Wavelength assignment,W4: G_conditional(T^annual),Alternate bands in the spectrometer overlap,-0.1476,-0.6770,0.2445,no,0.158974,0.160451,68009,34,tile,0.0130,0.9298,33,Table S10
+Wavelength assignment,W4: G_conditional(T^lim),Alternate bands in the spectrometer overlap,0.6112,0.1972,1.0394,yes,0.120042,0.113930,68009,34,tile,0.0270,0.9018,33,Table S10
+Wavelength assignment,W5: G_spectral,Three bands at each end,0.7247,0.0262,2.1636,yes,0.101841,0.094594,68009,34,tile,1.2786,8.779e-05,33,Table S10
+Wavelength assignment,W5: G_conditional(T^annual),Three bands at each end,-0.1447,-0.5399,0.1080,no,0.158974,0.160421,68009,34,tile,-0.1561,0.5483,33,Table S10
+Wavelength assignment,W5: G_conditional(T^lim),Three bands at each end,0.4706,0.0630,0.8890,yes,0.120042,0.115335,68009,34,tile,0.0315,0.8462,33,Table S10
+Wavelength assignment,W6: G_spectral,Last six mission bands,0.3186,-0.1586,1.4267,no,0.101841,0.098655,68009,34,tile,0.9551,0.004889,33,Table S10
+Wavelength assignment,W6: G_conditional(T^annual),Last six mission bands,-0.2611,-0.6769,0.1095,no,0.158974,0.161585,68009,34,tile,-0.2529,0.2491,33,Table S10
+Wavelength assignment,W6: G_conditional(T^lim),Last six mission bands,0.4095,0.0619,0.9679,yes,0.120042,0.115947,68009,34,tile,0.4864,0.5483,33,Table S10
+Wavelength assignment,W7: G_spectral,First six mission bands,0.6062,-0.0467,1.9902,no,0.101841,0.095779,68009,34,tile,0.9381,0.003905,33,Table S10
+Wavelength assignment,W7: G_conditional(T^annual),First six mission bands,-0.3663,-0.7251,0.0137,no,0.158974,0.162637,68009,34,tile,-0.0413,0.9438,33,Table S10
+Wavelength assignment,W7: G_conditional(T^lim),First six mission bands,0.1930,-0.1752,0.6753,no,0.120042,0.118111,68009,34,tile,0.0778,0.8601,33,Table S10
+Wavelength assignment,W8: G_spectral,One-based reading of bands 130–135,0.3631,-0.1597,1.5057,no,0.101841,0.098210,68009,34,tile,0.8909,0.1503,33,Table S10
+Wavelength assignment,W8: G_conditional(T^annual),One-based reading of bands 130–135,-0.1978,-0.6820,0.1908,no,0.158974,0.160952,68009,34,tile,-0.3801,0.3215,33,Table S10
+Wavelength assignment,W8: G_conditional(T^lim),One-based reading of bands 130–135,0.4815,0.1798,0.8683,yes,0.120042,0.115227,68009,34,tile,0.1157,0.7914,33,Table S10
+Reflectance shift,EnMAP + 0.1: G_spectral,simulation rebuilt,0.3961,-0.1638,1.5661,no,0.101809,0.097848,68009,34,tile,0.6638,0.03274,33,Table S17
+Reflectance shift,EnMAP + 0.1: G_conditional(T^annual),simulation rebuilt,-0.1293,-0.6361,0.2719,no,0.159659,0.160952,68009,34,tile,-0.3801,0.3669,33,Table S17
+Reflectance shift,EnMAP + 0.1: G_conditional(T^lim),simulation rebuilt,0.3903,0.0581,0.8027,yes,0.120059,0.116156,68009,34,tile,0.1157,0.7111,33,Table S17
+Reflectance shift,Shifted minus unshifted: G_spectral,,0.0330,-0.0824,0.1704,no,,,68009,34,tile,,,,Table S17
+Reflectance shift,Shifted minus unshifted: G_conditional(T^annual),,0.0684,-0.0198,0.1578,no,,,68009,34,tile,,,,Table S17
+Reflectance shift,Shifted minus unshifted: G_conditional(T^lim),,-0.0912,-0.2223,-0.0022,yes,,,68009,34,tile,,,,Table S17
+Cloud mask,Clear-area threshold 0.80,segment spectra recomputed and refitted,0.3631,-0.1597,1.5057,no,,,68009,34,tile,0.8909,0.1503,33,Table S13
+Cloud mask,Clear-area threshold 0.90,segment spectra recomputed and refitted,0.3631,-0.1597,1.5057,no,,,68009,34,tile,0.8909,0.1503,33,Table S13
+Cloud mask,Clear-area threshold 0.95,segment spectra recomputed and refitted,0.3631,-0.1597,1.5057,no,,,68009,34,tile,0.8909,0.1503,33,Table S13
+Cloud mask,Clear-area threshold 1.00,segment spectra recomputed and refitted,0.3631,-0.1597,1.5057,no,,,68009,34,tile,0.8909,0.1503,33,Table S13
+Evaluation protocol,"G_spectral, A",,3.8745,3.2254,4.2515,yes,,,31013,5,tile,,,,Table S13
+Evaluation protocol,"G_spectral, A on common test segments",,4.2158,2.0616,8.3102,yes,,,5791,5,tile,,,,Table S13
+Evaluation protocol,"G_spectral, B",,5.4972,3.7021,6.9491,yes,,,5791,5,tile,,,,Table S13
+Evaluation protocol,"G_spectral, C gaussian acquisition folds",,0.7406,0.1392,1.9999,yes,,,68009,34,tile,1.2875,0.003289,33,Table S13
+Evaluation protocol,"G_spectral, D measured s2a acquisition folds",,0.3631,-0.1597,1.5057,no,,,68009,34,tile,0.8909,0.1503,33,Table S13
+Largest acquisition group,Excluded from training and evaluation: G_spectral,group 3,0.9200,0.5203,1.3946,yes,,,18254,19,tile,,,,Tables 4 and S13
+Largest acquisition group,Excluded from training and evaluation: G_conditional(T^annual),group 3,0.3281,-0.2006,0.8169,no,,,18254,19,tile,,,,Tables 4 and S13
+Largest acquisition group,Excluded from training and evaluation: G_total(T^annual),group 3,0.2544,-0.2004,0.7034,no,,,18254,19,tile,,,,Tables 4 and S13
+One group excluded from evaluation,Group 0 excluded: G_spectral,,0.3801,-0.1237,1.4825,no,,,64531,28,tile,,,,Table S18; Fig. S2
+One group excluded from evaluation,Group 1 excluded: G_spectral,,0.2038,-0.2783,1.2566,no,,,60450,26,tile,,,,Table S18; Fig. S2
+One group excluded from evaluation,Group 2 excluded: G_spectral,,0.4357,-0.1167,1.7204,no,,,61114,30,tile,,,,Table S18; Fig. S2
+One group excluded from evaluation,Group 3 excluded: G_spectral,,0.8881,0.1447,1.7781,yes,,,18254,19,tile,,,,Table S18; Fig. S2
+One group excluded from evaluation,Group 4 excluded: G_spectral,,0.2890,-0.2312,1.4287,no,,,67687,33,tile,,,,Table S18; Fig. S2
+One group excluded from evaluation,Group 0 excluded: G_conditional(T^annual),,-0.2107,-0.6667,0.1050,no,,,64531,28,tile,,,,Table S18; Fig. S2
+One group excluded from evaluation,Group 1 excluded: G_conditional(T^annual),,-0.1853,-0.6518,0.2805,no,,,60450,26,tile,,,,Table S18; Fig. S2
+One group excluded from evaluation,Group 2 excluded: G_conditional(T^annual),,-0.3519,-0.8390,0.1127,no,,,61114,30,tile,,,,Table S18; Fig. S2
+One group excluded from evaluation,Group 3 excluded: G_conditional(T^annual),,-0.0695,-0.8369,0.3969,no,,,18254,19,tile,,,,Table S18; Fig. S2
+One group excluded from evaluation,Group 4 excluded: G_conditional(T^annual),,-0.1615,-0.6729,0.2640,no,,,67687,33,tile,,,,Table S18; Fig. S2
+One group excluded from evaluation,Group 0 excluded: G_conditional(T^lim),,0.5847,0.2489,0.9687,yes,,,64531,28,tile,,,,Table S18; Fig. S2
+One group excluded from evaluation,Group 1 excluded: G_conditional(T^lim),,0.5173,0.1602,0.9490,yes,,,60450,26,tile,,,,Table S18; Fig. S2
+One group excluded from evaluation,Group 2 excluded: G_conditional(T^lim),,0.4875,0.1097,0.9880,yes,,,61114,30,tile,,,,Table S18; Fig. S2
+One group excluded from evaluation,Group 3 excluded: G_conditional(T^lim),,0.3012,-0.2140,1.0288,no,,,18254,19,tile,,,,Table S18; Fig. S2
+One group excluded from evaluation,Group 4 excluded: G_conditional(T^lim),,0.4733,0.1444,0.8461,yes,,,67687,33,tile,,,,Table S18; Fig. S2
+One group excluded from evaluation,Group 0 excluded: G_40(T^annual),,0.9550,-0.0294,1.9638,no,,,64531,28,tile,,,,Table S18; Fig. S2
+One group excluded from evaluation,Group 1 excluded: G_40(T^annual),,0.2374,-0.7529,1.5487,no,,,60450,26,tile,,,,Table S18; Fig. S2
+One group excluded from evaluation,Group 2 excluded: G_40(T^annual),,0.4998,-0.4087,1.4451,no,,,61114,30,tile,,,,Table S18; Fig. S2
+One group excluded from evaluation,Group 3 excluded: G_40(T^annual),,1.6963,0.6561,2.2822,yes,,,18254,19,tile,,,,Table S18; Fig. S2
+One group excluded from evaluation,Group 4 excluded: G_40(T^annual),,0.9318,-0.0987,1.9742,no,,,67687,33,tile,,,,Table S18; Fig. S2
+One group excluded from evaluation,Group 0 excluded: I_40,,1.0188,0.2272,1.9868,yes,,,64531,28,tile,,,,Table S18; Fig. S2
+One group excluded from evaluation,Group 1 excluded: I_40,,1.6958,0.7740,2.5452,yes,,,60450,26,tile,,,,Table S18; Fig. S2
+One group excluded from evaluation,Group 2 excluded: I_40,,1.5316,0.9005,2.4577,yes,,,61114,30,tile,,,,Table S18; Fig. S2
+One group excluded from evaluation,Group 3 excluded: I_40,,0.8150,-0.1567,2.0374,no,,,18254,19,tile,,,,Table S18; Fig. S2
+One group excluded from evaluation,Group 4 excluded: I_40,,0.8792,0.2370,1.8512,yes,,,67687,33,tile,,,,Table S18; Fig. S2
+Class support,classes supported in the training fold: G_spectral,64984 segments,0.4152,-0.1482,1.5521,no,,,64984,34,tile,1.0382,0.1357,33,Tables 4 and S20
+Class support,classes supported in the training fold: G_conditional(T^annual),64984 segments,-0.4080,-1.0092,0.1794,no,,,64984,34,tile,-0.4878,0.2276,33,Tables 4 and S20
+Class support,classes supported in the training fold: G_conditional(T^lim),64984 segments,0.4271,0.0362,1.1064,yes,,,64984,34,tile,0.0248,0.698,33,Tables 4 and S20
+Class support,classes supported in the training fold: G_total(T^annual),64984 segments,-0.6033,-1.2881,-0.0736,yes,,,64984,34,tile,-0.3082,0.396,33,Tables 4 and S20
+Class support,classes supported in the training fold: G_total(T^lim),64984 segments,1.2349,0.3585,1.9379,yes,,,64984,34,tile,0.6629,0.1948,33,Tables 4 and S20
+Class support,classes supported in the training fold: G_40(T^annual),64984 segments,0.7239,-0.4372,2.1864,no,,,64984,34,tile,0.7265,0.1348,33,Tables 4 and S20
+Class support,classes supported in the training fold: G_40(T^lim),64984 segments,2.4403,1.4836,3.3661,yes,,,64984,34,tile,1.6369,0.02184,33,Tables 4 and S20
+Class support,classes supported in the training fold: D_40(T^lim),64984 segments,2.0131,0.9621,2.9702,yes,,,64984,34,tile,1.1571,0.0005145,33,Tables 4 and S20
+Class support,classes supported in the training fold: I_H,64984 segments,0.8352,0.2575,1.6205,yes,,,64984,34,tile,,,,Tables 4 and S20
+Class support,classes supported in the training fold: I_40,64984 segments,1.7164,0.6674,2.6351,yes,,,64984,34,tile,,,,Tables 4 and S20
+Class support,13 classes supported in every fold: G_spectral,64736 segments,0.8076,-0.1624,2.7957,no,,,64736,34,tile,1.2797,0.05942,33,Tables 4 and S20
+Class support,13 classes supported in every fold: G_conditional(T^annual),64736 segments,-0.0388,-0.5532,0.4284,no,,,64736,34,tile,0.2596,0.9298,33,Tables 4 and S20
+Class support,13 classes supported in every fold: G_conditional(T^lim),64736 segments,0.9149,0.4189,1.4377,yes,,,64736,34,tile,0.2998,0.6088,33,Tables 4 and S20
+Class support,13 classes supported in every fold: G_total(T^annual),64736 segments,-0.1943,-0.7662,0.4275,no,,,64736,34,tile,0.0409,0.5965,33,Tables 4 and S20
+Class support,13 classes supported in every fold: G_total(T^lim),64736 segments,2.3870,1.1580,3.2540,yes,,,64736,34,tile,1.0898,0.06001,33,Tables 4 and S20
+Class support,13 classes supported in every fold: G_40(T^annual),64736 segments,1.5893,0.4305,2.7749,yes,,,64736,34,tile,0.8487,0.02295,33,Tables 4 and S20
+Class support,13 classes supported in every fold: G_40(T^lim),64736 segments,2.4224,1.5004,3.5201,yes,,,64736,34,tile,1.8374,0.03071,33,Tables 4 and S20
+Class support,13 classes supported in every fold: D_40(T^lim),64736 segments,1.5075,0.7818,2.5655,yes,,,64736,34,tile,1.3114,0.003542,33,Tables 4 and S20
+Class support,13 classes supported in every fold: I_H,64736 segments,0.9538,0.3545,1.6585,yes,,,64736,34,tile,,,,Tables 4 and S20
+Class support,13 classes supported in every fold: I_40,64736 segments,0.8331,-0.1861,2.0731,no,,,64736,34,tile,,,,Tables 4 and S20

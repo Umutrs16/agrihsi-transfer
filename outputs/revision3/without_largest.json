@@ -1,0 +1,39 @@
+{
+  "excluded_fold": 3,
+  "excluded_segments": 49755,
+  "n_scored": 18254,
+  "note": "Models for the remaining folds were trained without the largest acquisition block. This is not the evaluation-only drop.",
+  "controlled": {
+    "estimate": 0.009199829357936395,
+    "ci95": [
+      0.005203065054668115,
+      0.013945932408394184
+    ],
+    "excludes_zero": true,
+    "n_boot": 1000,
+    "n_tiles": 19,
+    "n": 18254
+  },
+  "conditional": {
+    "estimate": 0.0032806878857282867,
+    "ci95": [
+      -0.002005992857167697,
+      0.008169312712436972
+    ],
+    "excludes_zero": false,
+    "n_boot": 1000,
+    "n_tiles": 19,
+    "n": 18254
+  },
+  "operational": {
+    "estimate": 0.0025440918257036427,
+    "ci95": [
+      -0.0020039817167307366,
+      0.007034343148678051
+    ],
+    "excludes_zero": false,
+    "n_boot": 1000,
+    "n_tiles": 19,
+    "n": 18254
+  }
+}

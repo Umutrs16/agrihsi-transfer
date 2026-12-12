@@ -1,0 +1,141 @@
+{
+  "selected_widths": [
+    {
+      "fold": 0,
+      "width": 20
+    },
+    {
+      "fold": 1,
+      "width": 10
+    },
+    {
+      "fold": 2,
+      "width": 40
+    },
+    {
+      "fold": 3,
+      "width": 40
+    },
+    {
+      "fold": 4,
+      "width": 40
+    }
+  ],
+  "selection_rule": "Inside each training block, a class-stratified 15 percent of the capped training rows chooses among 10, 20 and 40 components by macro-F1. The test block is not used. A tie uses the smaller width. Fixed widths 10 and 40 are also reported.",
+  "note": "PCA-40 was the strongest fixed width in the earlier test-set dimension sweep. The fusion results for that fixed width are therefore exploratory. The selected-width model is the comparison that does not use the test block to choose the width.",
+  "conditional_pca40": {
+    "estimate": 0.008818495977270357,
+    "ci95": [
+      -0.001169037451921128,
+      0.018888357712755773
+    ],
+    "excludes_zero": false,
+    "n_boot": 1000,
+    "n_tiles": 34,
+    "n": 68009,
+    "wilcoxon": {
+      "n_tiles": 33,
+      "median_delta": 0.00408525521609604,
+      "p_value": 0.17680824268609285
+    },
+    "macro_f1_left": 0.16977080156238558,
+    "macro_f1_right": 0.16095230558511522
+  },
+  "conditional_pca10": {
+    "estimate": 0.005976265674837583,
+    "ci95": [
+      -0.001743681759518021,
+      0.01347301286731268
+    ],
+    "excludes_zero": false,
+    "n_boot": 1000,
+    "n_tiles": 34,
+    "n": 68009,
+    "wilcoxon": {
+      "n_tiles": 33,
+      "median_delta": 0.009786212530852878,
+      "p_value": 0.024117250693961978
+    },
+    "macro_f1_left": 0.1669285712599528,
+    "macro_f1_right": 0.16095230558511522
+  },
+  "conditional_pca_selected": {
+    "estimate": 0.007476893029191606,
+    "ci95": [
+      -0.0015284844696108785,
+      0.017887689126751947
+    ],
+    "excludes_zero": false,
+    "n_boot": 1000,
+    "n_tiles": 34,
+    "n": 68009,
+    "wilcoxon": {
+      "n_tiles": 33,
+      "median_delta": 0.00408525521609604,
+      "p_value": 0.4908933094702661
+    },
+    "macro_f1_left": 0.16842919861430683,
+    "macro_f1_right": 0.16095230558511522
+  },
+  "representation_pca40_minus_full": {
+    "estimate": 0.010796303986376488,
+    "ci95": [
+      0.002255381826370247,
+      0.019894744860119735
+    ],
+    "excludes_zero": true,
+    "n_boot": 1000,
+    "n_tiles": 34,
+    "n": 68009,
+    "wilcoxon": {
+      "n_tiles": 33,
+      "median_delta": 0.0038453623496984,
+      "p_value": 0.0737137661781162
+    },
+    "macro_f1_left": 0.16977080156238558,
+    "macro_f1_right": 0.1589744975760091
+  },
+  "date_limited_pca40": {
+    "estimate": 0.019206424620590093,
+    "ci95": [
+      0.013017154756693173,
+      0.027287191114938533
+    ],
+    "excludes_zero": true,
+    "n_boot": 1000,
+    "n_tiles": 34,
+    "n": 68009,
+    "wilcoxon": {
+      "n_tiles": 33,
+      "median_delta": 0.015664792197050248,
+      "p_value": 0.027912633726373315
+    },
+    "macro_f1_left": 0.13443300042491624,
+    "macro_f1_right": 0.11522657580432615
+  },
+  "history_pca40": {
+    "estimate": 0.008761933873895067,
+    "ci95": [
+      -0.0010178060174344623,
+      0.015899251204690747
+    ],
+    "excludes_zero": false,
+    "n_boot": 1000,
+    "n_tiles": 34,
+    "n": 68009,
+    "wilcoxon": {
+      "n_tiles": 33,
+      "median_delta": 0.0070588235294117285,
+      "p_value": 0.11794296862270652
+    },
+    "macro_f1_left": 0.37421911595269797,
+    "macro_f1_right": 0.3654571820788029
+  },
+  "absolute": {
+    "s2_pca10": 0.1669285712599528,
+    "s2_pca40": 0.16977080156238558,
+    "s2_pca_selected": 0.16842919861430683,
+    "known_pca40": 0.13443300042491624,
+    "prior_pca40": 0.37421911595269797
+  }
+}

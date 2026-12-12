@@ -1,0 +1,1153 @@
+{
+  "wavelengths": {
+    "nominal_file": "resources/enmap_l2a_nominal_bands.csv",
+    "n_named_maps": 7,
+    "n_distinct_deletions": 6,
+    "identical_names": [
+      [
+        "drop_water_1400",
+        "drop_water_both"
+      ]
+    ],
+    "maps": {
+      "drop_first": {
+        "zero_based_indices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "one_based_band_numbers": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "centre_nm": [
+          418.416,
+          424.043,
+          429.457,
+          434.686,
+          439.757,
+          444.699
+        ]
+      },
+      "drop_last": {
+        "zero_based_indices": [
+          218,
+          219,
+          220,
+          221,
+          222,
+          223
+        ],
+        "one_based_band_numbers": [
+          219,
+          220,
+          221,
+          222,
+          223,
+          224
+        ],
+        "centre_nm": [
+          2407.62,
+          2415.21,
+          2422.78,
+          2430.32,
+          2437.83,
+          2445.3
+        ]
+      },
+      "drop_ends": {
+        "zero_based_indices": [
+          0,
+          1,
+          2,
+          221,
+          222,
+          223
+        ],
+        "one_based_band_numbers": [
+          1,
+          2,
+          3,
+          222,
+          223,
+          224
+        ],
+        "centre_nm": [
+          418.416,
+          424.043,
+          429.457,
+          2430.32,
+          2437.83,
+          2445.3
+        ]
+      },
+      "drop_water_1400": {
+        "zero_based_indices": [
+          130,
+          131,
+          132,
+          133,
+          134,
+          135
+        ],
+        "one_based_band_numbers": [
+          131,
+          132,
+          133,
+          134,
+          135,
+          136
+        ],
+        "centre_nm": [
+          1342.82,
+          1354.76,
+          1366.69,
+          1378.6,
+          1390.48,
+          1461.11
+        ]
+      },
+      "drop_water_1900": {
+        "zero_based_indices": [
+          163,
+          164,
+          165,
+          166,
+          167,
+          168
+        ],
+        "one_based_band_numbers": [
+          164,
+          165,
+          166,
+          167,
+          168,
+          169
+        ],
+        "centre_nm": [
+          1939.14,
+          1948.69,
+          1958.2,
+          1967.66,
+          1977.08,
+          1986.45
+        ]
+      },
+      "drop_water_both": {
+        "zero_based_indices": [
+          130,
+          131,
+          132,
+          133,
+          134,
+          135
+        ],
+        "one_based_band_numbers": [
+          131,
+          132,
+          133,
+          134,
+          135,
+          136
+        ],
+        "centre_nm": [
+          1342.82,
+          1354.76,
+          1366.69,
+          1378.6,
+          1390.48,
+          1461.11
+        ]
+      },
+      "drop_overlap_alternate": {
+        "zero_based_indices": [
+          79,
+          81,
+          83,
+          85,
+          87,
+          89
+        ],
+        "one_based_band_numbers": [
+          80,
+          82,
+          84,
+          86,
+          88,
+          90
+        ],
+        "centre_nm": [
+          901.962,
+          911.572,
+          920.08,
+          928.204,
+          936.335,
+          944.47
+        ]
+      }
+    },
+    "published_one_based_130_135": {
+      "zero_based_indices": [
+        129,
+        130,
+        131,
+        132,
+        133,
+        134
+      ],
+      "one_based_band_numbers": [
+        130,
+        131,
+        132,
+        133,
+        134,
+        135
+      ],
+      "centre_nm": [
+        1330.86,
+        1342.82,
+        1354.76,
+        1366.69,
+        1378.6,
+        1390.48
+      ],
+      "matches_existing_map": []
+    },
+    "published_read_as_zero_based_130_135": {
+      "zero_based_indices": [
+        130,
+        131,
+        132,
+        133,
+        134,
+        135
+      ],
+      "one_based_band_numbers": [
+        131,
+        132,
+        133,
+        134,
+        135,
+        136
+      ],
+      "centre_nm": [
+        1342.82,
+        1354.76,
+        1366.69,
+        1378.6,
+        1390.48,
+        1461.11
+      ],
+      "matches_existing_map": [
+        "drop_water_1400",
+        "drop_water_both"
+      ]
+    },
+    "printed_lower_bound_nm": 1130.86,
+    "band_130_centre_nm": 1330.86,
+    "note": "Li et al. name bands 130\u2013135 and print 1130.86\u20131390.48 nm. On this nominal table, 1-based band 130 is centred at 1330.86 nm and 1-based band 135 at 1390.48 nm. The printed lower bound does not match band 130. The upper bound matches 1-based band 135."
+  },
+  "from_saved_predictions": {
+    "pca40_limited_minus_annual": {
+      "estimate": 0.010387928643319735,
+      "ci95": [
+        0.003421596425943274,
+        0.01977798380294868
+      ],
+      "excludes_zero": true,
+      "n_boot": 1000,
+      "n_tiles": 34,
+      "n_finite": 1000,
+      "n": 68009
+    },
+    "date_limited_pca40_minus_full_spectrum": {
+      "estimate": 0.014391336814607483,
+      "ci95": [
+        0.008509033047588805,
+        0.022762513608498538
+      ],
+      "excludes_zero": true,
+      "n_boot": 1000,
+      "n_tiles": 34,
+      "n": 68009,
+      "wilcoxon": {
+        "n_tiles": 33,
+        "median_delta": 0.010654896136445574,
+        "p_value": 0.0027295206673443317
+      },
+      "macro_f1_left": 0.13443300042491624,
+      "macro_f1_right": 0.12004166361030875
+    },
+    "leave_one_acquisition_group": {
+      "controlled": [
+        {
+          "estimate": 0.0038006683036549277,
+          "ci95": [
+            -0.0012372777232707178,
+            0.014825225256722538
+          ],
+          "excludes_zero": false,
+          "n_boot": 1000,
+          "n_tiles": 28,
+          "n_finite": 1000,
+          "excluded_fold": 0,
+          "n": 64531
+        },
+        {
+          "estimate": 0.00203815025864712,
+          "ci95": [
+            -0.002783454326192132,
+            0.012565914364447943
+          ],
+          "excludes_zero": false,
+          "n_boot": 1000,
+          "n_tiles": 26,
+          "n_finite": 1000,
+          "excluded_fold": 1,
+          "n": 60450
+        },
+        {
+          "estimate": 0.004357393746741031,
+          "ci95": [
+            -0.0011674658362104305,
+            0.017204099481946802
+          ],
+          "excludes_zero": false,
+          "n_boot": 1000,
+          "n_tiles": 30,
+          "n_finite": 1000,
+          "excluded_fold": 2,
+          "n": 61114
+        },
+        {
+          "estimate": 0.008881355486718256,
+          "ci95": [
+            0.0014467346137747611,
+            0.01778109964651012
+          ],
+          "excludes_zero": true,
+          "n_boot": 1000,
+          "n_tiles": 19,
+          "n_finite": 1000,
+          "excluded_fold": 3,
+          "n": 18254
+        },
+        {
+          "estimate": 0.0028903831871461144,
+          "ci95": [
+            -0.002311724261716479,
+            0.014287432978208605
+          ],
+          "excludes_zero": false,
+          "n_boot": 1000,
+          "n_tiles": 33,
+          "n_finite": 1000,
+          "excluded_fold": 4,
+          "n": 67687
+        }
+      ],
+      "full_year_conditional": [
+        {
+          "estimate": -0.002106537878973247,
+          "ci95": [
+            -0.006667063643114068,
+            0.0010504925915741986
+          ],
+          "excludes_zero": false,
+          "n_boot": 1000,
+          "n_tiles": 28,
+          "n_finite": 1000,
+          "excluded_fold": 0,
+          "n": 64531
+        },
+        {
+          "estimate": -0.0018528232499379904,
+          "ci95": [
+            -0.006517843563244317,
+            0.0028053871263316907
+          ],
+          "excludes_zero": false,
+          "n_boot": 1000,
+          "n_tiles": 26,
+          "n_finite": 1000,
+          "excluded_fold": 1,
+          "n": 60450
+        },
+        {
+          "estimate": -0.0035193586730889737,
+          "ci95": [
+            -0.00838954728186993,
+            0.0011267845480526356
+          ],
+          "excludes_zero": false,
+          "n_boot": 1000,
+          "n_tiles": 30,
+          "n_finite": 1000,
+          "excluded_fold": 2,
+          "n": 61114
+        },
+        {
+          "estimate": -0.0006947937282114347,
+          "ci95": [
+            -0.008369197211197185,
+            0.003969306606828554
+          ],
+          "excludes_zero": false,
+          "n_boot": 1000,
+          "n_tiles": 19,
+          "n_finite": 1000,
+          "excluded_fold": 3,
+          "n": 18254
+        },
+        {
+          "estimate": -0.0016145363173510063,
+          "ci95": [
+            -0.006728693888008354,
+            0.0026399251037512407
+          ],
+          "excludes_zero": false,
+          "n_boot": 1000,
+          "n_tiles": 33,
+          "n_finite": 1000,
+          "excluded_fold": 4,
+          "n": 67687
+        }
+      ],
+      "date_limited_conditional": [
+        {
+          "estimate": 0.005847490013407022,
+          "ci95": [
+            0.002488516620525886,
+            0.00968715917570692
+          ],
+          "excludes_zero": true,
+          "n_boot": 1000,
+          "n_tiles": 28,
+          "n_finite": 1000,
+          "excluded_fold": 0,
+          "n": 64531
+        },
+        {
+          "estimate": 0.005172647477074452,
+          "ci95": [
+            0.0016023974256990975,
+            0.009489799585100715
+          ],
+          "excludes_zero": true,
+          "n_boot": 1000,
+          "n_tiles": 26,
+          "n_finite": 1000,
+          "excluded_fold": 1,
+          "n": 60450
+        },
+        {
+          "estimate": 0.0048751354089184296,
+          "ci95": [
+            0.001097258374250736,
+            0.009880183701851048
+          ],
+          "excludes_zero": true,
+          "n_boot": 1000,
+          "n_tiles": 30,
+          "n_finite": 1000,
+          "excluded_fold": 2,
+          "n": 61114
+        },
+        {
+          "estimate": 0.0030124434464903066,
+          "ci95": [
+            -0.002139752680305849,
+            0.010287876788913812
+          ],
+          "excludes_zero": false,
+          "n_boot": 1000,
+          "n_tiles": 19,
+          "n_finite": 1000,
+          "excluded_fold": 3,
+          "n": 18254
+        },
+        {
+          "estimate": 0.004732757445181646,
+          "ci95": [
+            0.0014437391436855484,
+            0.008460585948078678
+          ],
+          "excludes_zero": true,
+          "n_boot": 1000,
+          "n_tiles": 33,
+          "n_finite": 1000,
+          "excluded_fold": 4,
+          "n": 67687
+        }
+      ],
+      "full_year_pca40": [
+        {
+          "estimate": 0.009550357357888728,
+          "ci95": [
+            -0.0002935100212946309,
+            0.01963753273775198
+          ],
+          "excludes_zero": false,
+          "n_boot": 1000,
+          "n_tiles": 28,
+          "n_finite": 1000,
+          "excluded_fold": 0,
+          "n": 64531
+        },
+        {
+          "estimate": 0.002374385444537719,
+          "ci95": [
+            -0.00752870251819904,
+            0.015487268331478581
+          ],
+          "excludes_zero": false,
+          "n_boot": 1000,
+          "n_tiles": 26,
+          "n_finite": 1000,
+          "excluded_fold": 1,
+          "n": 60450
+        },
+        {
+          "estimate": 0.004998192681131802,
+          "ci95": [
+            -0.004086800056040986,
+            0.014450828170661343
+          ],
+          "excludes_zero": false,
+          "n_boot": 1000,
+          "n_tiles": 30,
+          "n_finite": 1000,
+          "excluded_fold": 2,
+          "n": 61114
+        },
+        {
+          "estimate": 0.016962598992431216,
+          "ci95": [
+            0.006561365564806803,
+            0.02282153505081515
+          ],
+          "excludes_zero": true,
+          "n_boot": 1000,
+          "n_tiles": 19,
+          "n_finite": 1000,
+          "excluded_fold": 3,
+          "n": 18254
+        },
+        {
+          "estimate": 0.0093181162269384,
+          "ci95": [
+            -0.0009870643408873162,
+            0.019742090317269798
+          ],
+          "excludes_zero": false,
+          "n_boot": 1000,
+          "n_tiles": 33,
+          "n_finite": 1000,
+          "excluded_fold": 4,
+          "n": 67687
+        }
+      ],
+      "pca40_limited_minus_annual": [
+        {
+          "estimate": 0.010188237002788175,
+          "ci95": [
+            0.002271871631130643,
+            0.019867608341246006
+          ],
+          "excludes_zero": true,
+          "n_boot": 1000,
+          "n_tiles": 28,
+          "n_finite": 1000,
+          "excluded_fold": 0,
+          "n": 64531
+        },
+        {
+          "estimate": 0.016957579274908194,
+          "ci95": [
+            0.007740398370490328,
+            0.02545237466591896
+          ],
+          "excludes_zero": true,
+          "n_boot": 1000,
+          "n_tiles": 26,
+          "n_finite": 1000,
+          "excluded_fold": 1,
+          "n": 60450
+        },
+        {
+          "estimate": 0.01531599728614988,
+          "ci95": [
+            0.009005466789340567,
+            0.024577148944921003
+          ],
+          "excludes_zero": true,
+          "n_boot": 1000,
+          "n_tiles": 30,
+          "n_finite": 1000,
+          "excluded_fold": 2,
+          "n": 61114
+        },
+        {
+          "estimate": 0.008150080461784948,
+          "ci95": [
+            -0.0015666602708558418,
+            0.02037424856231034
+          ],
+          "excludes_zero": false,
+          "n_boot": 1000,
+          "n_tiles": 19,
+          "n_finite": 1000,
+          "excluded_fold": 3,
+          "n": 18254
+        },
+        {
+          "estimate": 0.008791523791298744,
+          "ci95": [
+            0.002370317040618729,
+            0.018511688350814525
+          ],
+          "excludes_zero": true,
+          "n_boot": 1000,
+          "n_tiles": 33,
+          "n_finite": 1000,
+          "excluded_fold": 4,
+          "n": 67687
+        }
+      ]
+    },
+    "zero_based_published_reading": {
+      "map_name": "drop_water_1400",
+      "controlled": {
+        "estimate": 0.0036313452095612653,
+        "ci95": [
+          -0.0015966356820624947,
+          0.015056907895305708
+        ],
+        "excludes_zero": false,
+        "n_boot": 1000,
+        "n_tiles": 34,
+        "n": 68009,
+        "wilcoxon": {
+          "n_tiles": 33,
+          "median_delta": 0.008909027662527852,
+          "p_value": 0.15032372678920086
+        },
+        "macro_f1_left": 0.10184087682853042,
+        "macro_f1_right": 0.09820953161896916
+      },
+      "conditional": {
+        "estimate": -0.00197780800910613,
+        "ci95": [
+          -0.006820427619922286,
+          0.0019075956286662883
+        ],
+        "excludes_zero": false,
+        "n_boot": 1000,
+        "n_tiles": 34,
+        "n": 68009,
+        "wilcoxon": {
+          "n_tiles": 33,
+          "median_delta": -0.0038010999045519633,
+          "p_value": 0.3214736534282565
+        },
+        "macro_f1_left": 0.1589744975760091,
+        "macro_f1_right": 0.16095230558511522
+      },
+      "date_limited_conditional": {
+        "estimate": 0.00481508780598261,
+        "ci95": [
+          0.0017981369692945208,
+          0.008683294381261612
+        ],
+        "excludes_zero": true,
+        "n_boot": 1000,
+        "n_tiles": 34,
+        "n": 68009,
+        "wilcoxon": {
+          "n_tiles": 33,
+          "median_delta": 0.0011565637633591253,
+          "p_value": 0.7914111448917538
+        },
+        "macro_f1_left": 0.12004166361030875,
+        "macro_f1_right": 0.11522657580432615
+      },
+      "full_year_pca40": {
+        "estimate": 0.008818495977270357,
+        "ci95": [
+          -0.001169037451921128,
+          0.018888357712755773
+        ],
+        "excludes_zero": false,
+        "n_boot": 1000,
+        "n_tiles": 34,
+        "n": 68009,
+        "wilcoxon": {
+          "n_tiles": 33,
+          "median_delta": 0.00408525521609604,
+          "p_value": 0.17680824268609285
+        },
+        "macro_f1_left": 0.16977080156238558,
+        "macro_f1_right": 0.16095230558511522
+      },
+      "date_limited_pca40": {
+        "estimate": 0.019206424620590093,
+        "ci95": [
+          0.013017154756693173,
+          0.027287191114938533
+        ],
+        "excludes_zero": true,
+        "n_boot": 1000,
+        "n_tiles": 34,
+        "n": 68009,
+        "wilcoxon": {
+          "n_tiles": 33,
+          "median_delta": 0.015664792197050248,
+          "p_value": 0.027912633726373315
+        },
+        "macro_f1_left": 0.13443300042491624,
+        "macro_f1_right": 0.11522657580432615
+      }
+    }
+  },
+  "czech": {
+    "doi": "10.5281/zenodo.14160887",
+    "file": "03_Plodiny2023_2024_EnMAP.csv",
+    "version": "v1",
+    "year": 2024,
+    "doy": {
+      "169": "2024-06-17",
+      "211": "2024-07-29"
+    },
+    "n_bands": 224,
+    "wavelength_match": "nominal EnMAP L2A centres, maximum absolute difference 0 nm",
+    "classes": [
+      {
+        "position": 0,
+        "czech": "ozim\u00e9 obiloviny",
+        "english": "Winter cereals",
+        "n_spectra": 3587,
+        "n_blocks": 451,
+        "n_spectra_doy169": 3265,
+        "n_blocks_doy169": 385,
+        "n_spectra_doy211": 322,
+        "n_blocks_doy211": 66
+      },
+      {
+        "position": 1,
+        "czech": "tr\u00e1vy a p\u00edcniny",
+        "english": "Grasses and forage",
+        "n_spectra": 4385,
+        "n_blocks": 604,
+        "n_spectra_doy169": 3585,
+        "n_blocks_doy169": 464,
+        "n_spectra_doy211": 800,
+        "n_blocks_doy211": 141
+      },
+      {
+        "position": 2,
+        "czech": "slune\u010dnice (v\u010d. topinamburu)",
+        "english": "Sunflower, including Jerusalem artichoke",
+        "n_spectra": 529,
+        "n_blocks": 136,
+        "n_spectra_doy169": 528,
+        "n_blocks_doy169": 135,
+        "n_spectra_doy211": 1,
+        "n_blocks_doy211": 1
+      },
+      {
+        "position": 3,
+        "czech": "kuku\u0159ice",
+        "english": "Maize",
+        "n_spectra": 2076,
+        "n_blocks": 312,
+        "n_spectra_doy169": 1956,
+        "n_blocks_doy169": 286,
+        "n_spectra_doy211": 120,
+        "n_blocks_doy211": 26
+      },
+      {
+        "position": 4,
+        "czech": "jarn\u00ed obiloviny",
+        "english": "Spring cereals",
+        "n_spectra": 1221,
+        "n_blocks": 306,
+        "n_spectra_doy169": 965,
+        "n_blocks_doy169": 229,
+        "n_spectra_doy211": 256,
+        "n_blocks_doy211": 77
+      },
+      {
+        "position": 5,
+        "czech": "ozim\u00e1 \u0159epka (v\u010d. \u0159epice)",
+        "english": "Winter rapeseed, including turnip rape",
+        "n_spectra": 417,
+        "n_blocks": 97,
+        "n_spectra_doy169": 358,
+        "n_blocks_doy169": 80,
+        "n_spectra_doy211": 59,
+        "n_blocks_doy211": 17
+      },
+      {
+        "position": 6,
+        "czech": "luskoviny",
+        "english": "Legumes",
+        "n_spectra": 527,
+        "n_blocks": 147,
+        "n_spectra_doy169": 492,
+        "n_blocks_doy169": 126,
+        "n_spectra_doy211": 35,
+        "n_blocks_doy211": 21
+      },
+      {
+        "position": 7,
+        "czech": "zelenina",
+        "english": "Vegetables",
+        "n_spectra": 348,
+        "n_blocks": 106,
+        "n_spectra_doy169": 329,
+        "n_blocks_doy169": 90,
+        "n_spectra_doy211": 19,
+        "n_blocks_doy211": 16
+      },
+      {
+        "position": 8,
+        "czech": "brambory",
+        "english": "Potatoes",
+        "n_spectra": 290,
+        "n_blocks": 191,
+        "n_spectra_doy169": 215,
+        "n_blocks_doy169": 122,
+        "n_spectra_doy211": 75,
+        "n_blocks_doy211": 69
+      },
+      {
+        "position": 9,
+        "czech": "\u0159epa",
+        "english": "Beet",
+        "n_spectra": 111,
+        "n_blocks": 53,
+        "n_spectra_doy169": 110,
+        "n_blocks_doy169": 52,
+        "n_spectra_doy211": 1,
+        "n_blocks_doy211": 1
+      }
+    ],
+    "shared_date_classes": [
+      {
+        "position": 0,
+        "czech": "ozim\u00e9 obiloviny",
+        "english": "Winter cereals",
+        "n_spectra": 3587,
+        "n_blocks": 451,
+        "n_spectra_doy169": 3265,
+        "n_blocks_doy169": 385,
+        "n_spectra_doy211": 322,
+        "n_blocks_doy211": 66
+      },
+      {
+        "position": 1,
+        "czech": "tr\u00e1vy a p\u00edcniny",
+        "english": "Grasses and forage",
+        "n_spectra": 4385,
+        "n_blocks": 604,
+        "n_spectra_doy169": 3585,
+        "n_blocks_doy169": 464,
+        "n_spectra_doy211": 800,
+        "n_blocks_doy211": 141
+      },
+      {
+        "position": 3,
+        "czech": "kuku\u0159ice",
+        "english": "Maize",
+        "n_spectra": 2076,
+        "n_blocks": 312,
+        "n_spectra_doy169": 1956,
+        "n_blocks_doy169": 286,
+        "n_spectra_doy211": 120,
+        "n_blocks_doy211": 26
+      },
+      {
+        "position": 4,
+        "czech": "jarn\u00ed obiloviny",
+        "english": "Spring cereals",
+        "n_spectra": 1221,
+        "n_blocks": 306,
+        "n_spectra_doy169": 965,
+        "n_blocks_doy169": 229,
+        "n_spectra_doy211": 256,
+        "n_blocks_doy211": 77
+      },
+      {
+        "position": 6,
+        "czech": "luskoviny",
+        "english": "Legumes",
+        "n_spectra": 527,
+        "n_blocks": 147,
+        "n_spectra_doy169": 492,
+        "n_blocks_doy169": 126,
+        "n_spectra_doy211": 35,
+        "n_blocks_doy211": 21
+      },
+      {
+        "position": 8,
+        "czech": "brambory",
+        "english": "Potatoes",
+        "n_spectra": 290,
+        "n_blocks": 191,
+        "n_spectra_doy169": 215,
+        "n_blocks_doy169": 122,
+        "n_spectra_doy211": 75,
+        "n_blocks_doy211": 69
+      }
+    ],
+    "shared_rule": "A SAMAS group is shared when both acquisition days contain at least 20 block identifiers. Both directions use that same set, and groups outside it are removed from training and testing.",
+    "date_transfer_absolute": [
+      {
+        "train_doy": 169,
+        "test_doy": 211,
+        "macro_f1_h": 0.3071519614692191,
+        "macro_f1_m": 0.2819771198998232,
+        "estimate": 0.025174841569395867,
+        "ci95": [
+          -1.399562943041146e-06,
+          0.05179859647433968
+        ],
+        "n": 1603,
+        "n_groups": 163,
+        "classes": [
+          0,
+          1,
+          3,
+          4,
+          6,
+          8
+        ]
+      },
+      {
+        "train_doy": 211,
+        "test_doy": 169,
+        "macro_f1_h": 0.20104117773674965,
+        "macro_f1_m": 0.20291716999418144,
+        "estimate": -0.001875992257431791,
+        "ci95": [
+          -0.010130477848460676,
+          0.005964409234922726
+        ],
+        "n": 10466,
+        "n_groups": 595,
+        "classes": [
+          0,
+          1,
+          3,
+          4,
+          6,
+          8
+        ]
+      }
+    ],
+    "block_grouped": {
+      "macro_f1_h": 0.49831500896007197,
+      "macro_f1_m": 0.4529603292574997,
+      "estimate": 0.04535467970257229,
+      "ci95": [
+        0.03497056916840248,
+        0.05586051784194866
+      ],
+      "n": 13491,
+      "n_blocks": 769
+    }
+  },
+  "published_one_based": {
+    "definition": "1-based mission bands 130\u2013135, zero-based indices 129\u2013134, centres 1330.86\u20131390.48 nm. Only the simulated Sentinel-2A arm was refit. Full EnMAP and principal-component predictions are the saved ones.",
+    "controlled": {
+      "estimate": 0.0036313452095612653,
+      "ci95": [
+        -0.0015966356820624947,
+        0.015056907895305708
+      ],
+      "excludes_zero": false,
+      "n_boot": 1000,
+      "n_tiles": 34,
+      "n": 68009,
+      "wilcoxon": {
+        "n_tiles": 33,
+        "median_delta": 0.008909027662527852,
+        "p_value": 0.15032372678920086
+      },
+      "macro_f1_left": 0.10184087682853042,
+      "macro_f1_right": 0.09820953161896916
+    },
+    "conditional": {
+      "estimate": -0.00197780800910613,
+      "ci95": [
+        -0.006820427619922286,
+        0.0019075956286662883
+      ],
+      "excludes_zero": false,
+      "n_boot": 1000,
+      "n_tiles": 34,
+      "n": 68009,
+      "wilcoxon": {
+        "n_tiles": 33,
+        "median_delta": -0.0038010999045519633,
+        "p_value": 0.3214736534282565
+      },
+      "macro_f1_left": 0.1589744975760091,
+      "macro_f1_right": 0.16095230558511522
+    },
+    "date_limited_conditional": {
+      "estimate": 0.00481508780598261,
+      "ci95": [
+        0.0017981369692945208,
+        0.008683294381261612
+      ],
+      "excludes_zero": true,
+      "n_boot": 1000,
+      "n_tiles": 34,
+      "n": 68009,
+      "wilcoxon": {
+        "n_tiles": 33,
+        "median_delta": 0.0011565637633591253,
+        "p_value": 0.7914111448917538
+      },
+      "macro_f1_left": 0.12004166361030875,
+      "macro_f1_right": 0.11522657580432615
+    },
+    "full_year_pca40": {
+      "estimate": 0.008818495977270357,
+      "ci95": [
+        -0.001169037451921128,
+        0.018888357712755773
+      ],
+      "excludes_zero": false,
+      "n_boot": 1000,
+      "n_tiles": 34,
+      "n": 68009,
+      "wilcoxon": {
+        "n_tiles": 33,
+        "median_delta": 0.00408525521609604,
+        "p_value": 0.17680824268609285
+      },
+      "macro_f1_left": 0.16977080156238558,
+      "macro_f1_right": 0.16095230558511522
+    },
+    "date_limited_pca40": {
+      "estimate": 0.019206424620590093,
+      "ci95": [
+        0.013017154756693173,
+        0.027287191114938533
+      ],
+      "excludes_zero": true,
+      "n_boot": 1000,
+      "n_tiles": 34,
+      "n": 68009,
+      "wilcoxon": {
+        "n_tiles": 33,
+        "median_delta": 0.015664792197050248,
+        "p_value": 0.027912633726373315
+      },
+      "macro_f1_left": 0.13443300042491624,
+      "macro_f1_right": 0.11522657580432615
+    }
+  },
+  "shift_five_fold": {
+    "definition": "EnMAP reflectance increased by 0.1 and the Sentinel-2A simulation rebuilt from that cube. The Sentinel-2 time series is not shifted. The primary wavelength map is reselected inside each training fold, as in the main fit. This shift is not adopted.",
+    "controlled": {
+      "estimate": 0.003961008964204912,
+      "ci95": [
+        -0.0016382507154317622,
+        0.015660910539227003
+      ],
+      "excludes_zero": false,
+      "n_boot": 1000,
+      "n_tiles": 34,
+      "n": 68009,
+      "wilcoxon": {
+        "n_tiles": 33,
+        "median_delta": 0.0066375050451546735,
+        "p_value": 0.0327407425204708
+      },
+      "macro_f1_left": 0.10180919847411923,
+      "macro_f1_right": 0.09784818950991432
+    },
+    "conditional": {
+      "estimate": -0.00129343350035796,
+      "ci95": [
+        -0.006361467896873083,
+        0.002718742229185446
+      ],
+      "excludes_zero": false,
+      "n_boot": 1000,
+      "n_tiles": 34,
+      "n": 68009,
+      "wilcoxon": {
+        "n_tiles": 33,
+        "median_delta": -0.0038010999045519633,
+        "p_value": 0.3669361248612404
+      },
+      "macro_f1_left": 0.15965887208475726,
+      "macro_f1_right": 0.16095230558511522
+    },
+    "date_limited_conditional": {
+      "estimate": 0.003902594922604169,
+      "ci95": [
+        0.0005809609707795652,
+        0.00802688636723412
+      ],
+      "excludes_zero": true,
+      "n_boot": 1000,
+      "n_tiles": 34,
+      "n": 68009,
+      "wilcoxon": {
+        "n_tiles": 33,
+        "median_delta": 0.0011565637633591253,
+        "p_value": 0.7110985529143363
+      },
+      "macro_f1_left": 0.12005873567946951,
+      "macro_f1_right": 0.11615614075686534
+    },
+    "controlled_minus_unshifted": {
+      "estimate": 0.00032966375464364706,
+      "ci95": [
+        -0.0008242988264754864,
+        0.0017042030039415052
+      ],
+      "excludes_zero": false,
+      "n_boot": 1000,
+      "n_tiles": 34,
+      "n_finite": 1000,
+      "n": 68009
+    },
+    "conditional_minus_unshifted": {
+      "estimate": 0.0006843745087481701,
+      "ci95": [
+        -0.00019820974475876494,
+        0.0015780220233940411
+      ],
+      "excludes_zero": false,
+      "n_boot": 1000,
+      "n_tiles": 34,
+      "n_finite": 1000,
+      "n": 68009
+    },
+    "date_limited_minus_unshifted": {
+      "estimate": -0.0009124928833784407,
+      "ci95": [
+        -0.002222937018045931,
+        -2.2253277198344704e-05
+      ],
+      "excludes_zero": true,
+      "n_boot": 1000,
+      "n_tiles": 34,
+      "n_finite": 1000,
+      "n": 68009
+    }
+  }
+}

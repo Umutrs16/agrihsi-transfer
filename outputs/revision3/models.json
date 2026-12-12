@@ -1,0 +1,737 @@
+{
+  "chosen_map": "drop_water_both",
+  "wavelength_maps": {
+    "drop_water_both": {
+      "controlled": {
+        "estimate": 0.0036313452095612653,
+        "ci95": [
+          -0.0015966356820624947,
+          0.015056907895305708
+        ],
+        "excludes_zero": false,
+        "n_boot": 1000,
+        "n_tiles": 34,
+        "n": 68009,
+        "wilcoxon": {
+          "n_tiles": 33,
+          "median_delta": 0.008909027662527852,
+          "p_value": 0.15032372678920086
+        },
+        "macro_f1_left": 0.10184087682853042,
+        "macro_f1_right": 0.09820953161896916
+      },
+      "conditional": {
+        "estimate": -0.00197780800910613,
+        "ci95": [
+          -0.006820427619922286,
+          0.0019075956286662883
+        ],
+        "excludes_zero": false,
+        "n_boot": 1000,
+        "n_tiles": 34,
+        "n": 68009,
+        "wilcoxon": {
+          "n_tiles": 33,
+          "median_delta": -0.0038010999045519633,
+          "p_value": 0.3214736534282565
+        },
+        "macro_f1_left": 0.1589744975760091,
+        "macro_f1_right": 0.16095230558511522
+      },
+      "date_limited_conditional": {
+        "estimate": 0.00481508780598261,
+        "ci95": [
+          0.0017981369692945208,
+          0.008683294381261612
+        ],
+        "excludes_zero": true,
+        "n_boot": 1000,
+        "n_tiles": 34,
+        "n": 68009,
+        "wilcoxon": {
+          "n_tiles": 33,
+          "median_delta": 0.0011565637633591253,
+          "p_value": 0.7914111448917538
+        },
+        "macro_f1_left": 0.12004166361030875,
+        "macro_f1_right": 0.11522657580432615
+      },
+      "source": "published revision predictions"
+    },
+    "drop_water_1400": {
+      "controlled": {
+        "estimate": 0.0036313452095612653,
+        "ci95": [
+          -0.0015966356820624947,
+          0.015056907895305708
+        ],
+        "excludes_zero": false,
+        "n_boot": 1000,
+        "n_tiles": 34,
+        "n": 68009,
+        "wilcoxon": {
+          "n_tiles": 33,
+          "median_delta": 0.008909027662527852,
+          "p_value": 0.15032372678920086
+        },
+        "macro_f1_left": 0.10184087682853042,
+        "macro_f1_right": 0.09820953161896916
+      },
+      "conditional": {
+        "estimate": -0.00197780800910613,
+        "ci95": [
+          -0.006820427619922286,
+          0.0019075956286662883
+        ],
+        "excludes_zero": false,
+        "n_boot": 1000,
+        "n_tiles": 34,
+        "n": 68009,
+        "wilcoxon": {
+          "n_tiles": 33,
+          "median_delta": -0.0038010999045519633,
+          "p_value": 0.3214736534282565
+        },
+        "macro_f1_left": 0.1589744975760091,
+        "macro_f1_right": 0.16095230558511522
+      },
+      "date_limited_conditional": {
+        "estimate": 0.00481508780598261,
+        "ci95": [
+          0.0017981369692945208,
+          0.008683294381261612
+        ],
+        "excludes_zero": true,
+        "n_boot": 1000,
+        "n_tiles": 34,
+        "n": 68009,
+        "wilcoxon": {
+          "n_tiles": 33,
+          "median_delta": 0.0011565637633591253,
+          "p_value": 0.7914111448917538
+        },
+        "macro_f1_left": 0.12004166361030875,
+        "macro_f1_right": 0.11522657580432615
+      },
+      "source": "refit simulated multispectral arm only"
+    },
+    "drop_water_1900": {
+      "controlled": {
+        "estimate": 0.0025231878427545706,
+        "ci95": [
+          -0.0028604720952260217,
+          0.014196734981292035
+        ],
+        "excludes_zero": false,
+        "n_boot": 1000,
+        "n_tiles": 34,
+        "n": 68009,
+        "wilcoxon": {
+          "n_tiles": 33,
+          "median_delta": 0.0031578476869231903,
+          "p_value": 0.07840504459124006
+        },
+        "macro_f1_left": 0.10184087682853042,
+        "macro_f1_right": 0.09931768898577585
+      },
+      "conditional": {
+        "estimate": 0.002146581931127045,
+        "ci95": [
+          -0.0018826423601030276,
+          0.005410637720621984
+        ],
+        "excludes_zero": false,
+        "n_boot": 1000,
+        "n_tiles": 34,
+        "n": 68009,
+        "wilcoxon": {
+          "n_tiles": 33,
+          "median_delta": 0.0008828122091010804,
+          "p_value": 0.3959935172460973
+        },
+        "macro_f1_left": 0.1589744975760091,
+        "macro_f1_right": 0.15682791564488205
+      },
+      "date_limited_conditional": {
+        "estimate": 0.00335270100630658,
+        "ci95": [
+          -0.000826255520157705,
+          0.00804078350869708
+        ],
+        "excludes_zero": false,
+        "n_boot": 1000,
+        "n_tiles": 34,
+        "n": 68009,
+        "wilcoxon": {
+          "n_tiles": 33,
+          "median_delta": 0.0030420466268548385,
+          "p_value": 0.22764195245690644
+        },
+        "macro_f1_left": 0.12004166361030875,
+        "macro_f1_right": 0.11668896260400217
+      },
+      "source": "refit simulated multispectral arm only"
+    },
+    "drop_overlap_alternate": {
+      "controlled": {
+        "estimate": 0.004167033082615693,
+        "ci95": [
+          -0.0013440541598116285,
+          0.016849487252353534
+        ],
+        "excludes_zero": false,
+        "n_boot": 1000,
+        "n_tiles": 34,
+        "n": 68009,
+        "wilcoxon": {
+          "n_tiles": 33,
+          "median_delta": 0.00799441007622645,
+          "p_value": 0.06187011740701427
+        },
+        "macro_f1_left": 0.10184087682853042,
+        "macro_f1_right": 0.09767384374591473
+      },
+      "conditional": {
+        "estimate": -0.001476060802464374,
+        "ci95": [
+          -0.006769912614103675,
+          0.0024446070611816675
+        ],
+        "excludes_zero": false,
+        "n_boot": 1000,
+        "n_tiles": 34,
+        "n": 68009,
+        "wilcoxon": {
+          "n_tiles": 33,
+          "median_delta": 0.00012985243081878317,
+          "p_value": 0.9297692913096398
+        },
+        "macro_f1_left": 0.1589744975760091,
+        "macro_f1_right": 0.16045055837847347
+      },
+      "date_limited_conditional": {
+        "estimate": 0.006111798456641379,
+        "ci95": [
+          0.0019717962530900524,
+          0.01039428584679405
+        ],
+        "excludes_zero": true,
+        "n_boot": 1000,
+        "n_tiles": 34,
+        "n": 68009,
+        "wilcoxon": {
+          "n_tiles": 33,
+          "median_delta": 0.00027005085309816934,
+          "p_value": 0.9017957032192498
+        },
+        "macro_f1_left": 0.12004166361030875,
+        "macro_f1_right": 0.11392986515366738
+      },
+      "source": "refit simulated multispectral arm only"
+    },
+    "drop_ends": {
+      "controlled": {
+        "estimate": 0.007246895519633298,
+        "ci95": [
+          0.00026158748400246205,
+          0.021636392921935903
+        ],
+        "excludes_zero": true,
+        "n_boot": 1000,
+        "n_tiles": 34,
+        "n": 68009,
+        "wilcoxon": {
+          "n_tiles": 33,
+          "median_delta": 0.01278573127403565,
+          "p_value": 8.779265843067968e-05
+        },
+        "macro_f1_left": 0.10184087682853042,
+        "macro_f1_right": 0.09459398130889712
+      },
+      "conditional": {
+        "estimate": -0.0014465416174240242,
+        "ci95": [
+          -0.005399136129426425,
+          0.0010802208946161403
+        ],
+        "excludes_zero": false,
+        "n_boot": 1000,
+        "n_tiles": 34,
+        "n": 68009,
+        "wilcoxon": {
+          "n_tiles": 33,
+          "median_delta": -0.0015608717491339408,
+          "p_value": 0.5483312094584107
+        },
+        "macro_f1_left": 0.1589744975760091,
+        "macro_f1_right": 0.16042103919343312
+      },
+      "date_limited_conditional": {
+        "estimate": 0.004706486731275203,
+        "ci95": [
+          0.0006298090857838918,
+          0.008890011100455654
+        ],
+        "excludes_zero": true,
+        "n_boot": 1000,
+        "n_tiles": 34,
+        "n": 68009,
+        "wilcoxon": {
+          "n_tiles": 33,
+          "median_delta": 0.00031501968832212124,
+          "p_value": 0.8462361565325409
+        },
+        "macro_f1_left": 0.12004166361030875,
+        "macro_f1_right": 0.11533517687903355
+      },
+      "source": "refit simulated multispectral arm only"
+    },
+    "drop_last": {
+      "controlled": {
+        "estimate": 0.0031856307594393812,
+        "ci95": [
+          -0.001586219244841916,
+          0.014267276251470522
+        ],
+        "excludes_zero": false,
+        "n_boot": 1000,
+        "n_tiles": 34,
+        "n": 68009,
+        "wilcoxon": {
+          "n_tiles": 33,
+          "median_delta": 0.00955133813372494,
+          "p_value": 0.004889282543301987
+        },
+        "macro_f1_left": 0.10184087682853042,
+        "macro_f1_right": 0.09865524606909104
+      },
+      "conditional": {
+        "estimate": -0.0026109109464765856,
+        "ci95": [
+          -0.006768756582641758,
+          0.0010951237833723112
+        ],
+        "excludes_zero": false,
+        "n_boot": 1000,
+        "n_tiles": 34,
+        "n": 68009,
+        "wilcoxon": {
+          "n_tiles": 33,
+          "median_delta": -0.002528568901747713,
+          "p_value": 0.24908834253437817
+        },
+        "macro_f1_left": 0.1589744975760091,
+        "macro_f1_right": 0.16158540852248568
+      },
+      "date_limited_conditional": {
+        "estimate": 0.0040947445889629175,
+        "ci95": [
+          0.0006186617403910234,
+          0.009679439174783559
+        ],
+        "excludes_zero": true,
+        "n_boot": 1000,
+        "n_tiles": 34,
+        "n": 68009,
+        "wilcoxon": {
+          "n_tiles": 33,
+          "median_delta": 0.004864366336228679,
+          "p_value": 0.5483312094584107
+        },
+        "macro_f1_left": 0.12004166361030875,
+        "macro_f1_right": 0.11594691902134584
+      },
+      "source": "refit simulated multispectral arm only"
+    },
+    "drop_first": {
+      "controlled": {
+        "estimate": 0.0060616936758041695,
+        "ci95": [
+          -0.00046706719250635894,
+          0.019901794489445155
+        ],
+        "excludes_zero": false,
+        "n_boot": 1000,
+        "n_tiles": 34,
+        "n": 68009,
+        "wilcoxon": {
+          "n_tiles": 33,
+          "median_delta": 0.009381032884790919,
+          "p_value": 0.0039052935790547657
+        },
+        "macro_f1_left": 0.10184087682853042,
+        "macro_f1_right": 0.09577918315272625
+      },
+      "conditional": {
+        "estimate": -0.0036628035449730034,
+        "ci95": [
+          -0.007251121928796376,
+          0.00013727773967048073
+        ],
+        "excludes_zero": false,
+        "n_boot": 1000,
+        "n_tiles": 34,
+        "n": 68009,
+        "wilcoxon": {
+          "n_tiles": 33,
+          "median_delta": -0.00041279304336167,
+          "p_value": 0.9437899661716074
+        },
+        "macro_f1_left": 0.1589744975760091,
+        "macro_f1_right": 0.1626373011209821
+      },
+      "date_limited_conditional": {
+        "estimate": 0.0019303037255655187,
+        "ci95": [
+          -0.0017523484056667822,
+          0.006752916547638941
+        ],
+        "excludes_zero": false,
+        "n_boot": 1000,
+        "n_tiles": 34,
+        "n": 68009,
+        "wilcoxon": {
+          "n_tiles": 33,
+          "median_delta": 0.000778348928010833,
+          "p_value": 0.8600672783795744
+        },
+        "macro_f1_left": 0.12004166361030875,
+        "macro_f1_right": 0.11811135988474324
+      },
+      "source": "refit simulated multispectral arm only"
+    }
+  },
+  "history_conditional_same_simulated_bands": {
+    "estimate": -0.0002451162541269314,
+    "ci95": [
+      -0.008036071895948248,
+      0.005796214023495022
+    ],
+    "excludes_zero": false,
+    "n_boot": 1000,
+    "n_tiles": 34,
+    "n": 68009,
+    "wilcoxon": {
+      "n_tiles": 33,
+      "median_delta": 0.0010876428536945038,
+      "p_value": 0.8933935656722359
+    },
+    "macro_f1_left": 0.36521206582467597,
+    "macro_f1_right": 0.3654571820788029
+  },
+  "history_date_limited_conditional": {
+    "estimate": 0.001457967517994041,
+    "ci95": [
+      -0.002175684188558727,
+      0.005738907912226989
+    ],
+    "excludes_zero": false,
+    "n_boot": 1000,
+    "n_tiles": 34,
+    "n": 68009,
+    "wilcoxon": {
+      "n_tiles": 33,
+      "median_delta": 0.005234343744237258,
+      "p_value": 0.21026795741597137
+    },
+    "macro_f1_left": 0.3431641583439136,
+    "macro_f1_right": 0.3417061908259196
+  },
+  "previous_complete_month": {
+    "definition": "Sentinel-2 frames whose nominal month is strictly before the EnMAP month. May uses January-April and June uses January-May.",
+    "conditional": {
+      "estimate": 0.005889179960071642,
+      "ci95": [
+        0.0029151000370337327,
+        0.010511321656679106
+      ],
+      "excludes_zero": true,
+      "n_boot": 1000,
+      "n_tiles": 34,
+      "n": 68009,
+      "wilcoxon": {
+        "n_tiles": 33,
+        "median_delta": 0.009774784916999207,
+        "p_value": 0.0007033341098576784
+      },
+      "macro_f1_left": 0.11959041153709511,
+      "macro_f1_right": 0.11370123157702347
+    },
+    "operational": {
+      "estimate": 0.02074276154214162,
+      "ci95": [
+        0.014402765259693466,
+        0.025135379040957754
+      ],
+      "excludes_zero": true,
+      "n_boot": 1000,
+      "n_tiles": 34,
+      "n": 68009,
+      "wilcoxon": {
+        "n_tiles": 33,
+        "median_delta": 0.013119921503252835,
+        "p_value": 0.0004383400082588196
+      },
+      "macro_f1_left": 0.11959041153709511,
+      "macro_f1_right": 0.09884764999495349
+    },
+    "additional_view": {
+      "estimate": 0.01485358158206998,
+      "ci95": [
+        0.008727910691133779,
+        0.01786609530418785
+      ],
+      "excludes_zero": true,
+      "n_boot": 1000,
+      "n_tiles": 34,
+      "n": 68009,
+      "wilcoxon": {
+        "n_tiles": 33,
+        "median_delta": 0.005160795775845023,
+        "p_value": 0.1495387339964509
+      },
+      "macro_f1_left": 0.11370123157702347,
+      "macro_f1_right": 0.09884764999495349
+    }
+  },
+  "tuned_hgb": {
+    "controlled": {
+      "estimate": 0.004276735711992025,
+      "ci95": [
+        -0.0009462376746232386,
+        0.014965769775868894
+      ],
+      "excludes_zero": false,
+      "n_boot": 1000,
+      "n_tiles": 34,
+      "n": 68009,
+      "wilcoxon": {
+        "n_tiles": 33,
+        "median_delta": 0.009067719148548606,
+        "p_value": 0.0029293801080887165
+      },
+      "macro_f1_left": 0.10177599078850066,
+      "macro_f1_right": 0.09749925507650864
+    },
+    "conditional": {
+      "estimate": -0.0017969736499659772,
+      "ci95": [
+        -0.00709240081911895,
+        0.002306992810294996
+      ],
+      "excludes_zero": false,
+      "n_boot": 1000,
+      "n_tiles": 34,
+      "n": 68009,
+      "wilcoxon": {
+        "n_tiles": 33,
+        "median_delta": -0.004468642246808763,
+        "p_value": 0.25653275568038225
+      },
+      "macro_f1_left": 0.1564885459596369,
+      "macro_f1_right": 0.15828551960960288
+    },
+    "operational": {
+      "estimate": -0.0011432732135269463,
+      "ci95": [
+        -0.006038090009292308,
+        0.002771634830221345
+      ],
+      "excludes_zero": false,
+      "n_boot": 1000,
+      "n_tiles": 34,
+      "n": 68009,
+      "wilcoxon": {
+        "n_tiles": 33,
+        "median_delta": -0.004704079255596072,
+        "p_value": 0.27976055652834475
+      },
+      "macro_f1_left": 0.1564885459596369,
+      "macro_f1_right": 0.15763181917316385
+    },
+    "date_limited_conditional": {
+      "estimate": 0.008904778934086408,
+      "ci95": [
+        0.005141024370244688,
+        0.012954043797880854
+      ],
+      "excludes_zero": true,
+      "n_boot": 1000,
+      "n_tiles": 34,
+      "n": 68009,
+      "wilcoxon": {
+        "n_tiles": 33,
+        "median_delta": 0.003795915854980625,
+        "p_value": 0.5021234466694295
+      },
+      "macro_f1_left": 0.12154927646354054,
+      "macro_f1_right": 0.11264449752945413
+    }
+  },
+  "catboost": {
+    "controlled": {
+      "estimate": 0.005548148604468034,
+      "ci95": [
+        0.0020818722938628536,
+        0.00868511941190336
+      ],
+      "excludes_zero": true,
+      "n_boot": 1000,
+      "n_tiles": 34,
+      "n": 68009,
+      "wilcoxon": {
+        "n_tiles": 33,
+        "median_delta": 0.004735806466991746,
+        "p_value": 0.04746458803679035
+      },
+      "macro_f1_left": 0.09873594868918274,
+      "macro_f1_right": 0.09318780008471471
+    },
+    "conditional": {
+      "estimate": -0.0030111112205594426,
+      "ci95": [
+        -0.007834290253367458,
+        0.0012855818286593044
+      ],
+      "excludes_zero": false,
+      "n_boot": 1000,
+      "n_tiles": 34,
+      "n": 68009,
+      "wilcoxon": {
+        "n_tiles": 33,
+        "median_delta": -0.0007354146138174034,
+        "p_value": 0.7778494691010565
+      },
+      "macro_f1_left": 0.15548435553602336,
+      "macro_f1_right": 0.1584954667565828
+    },
+    "operational": {
+      "estimate": -0.0012577903785423172,
+      "ci95": [
+        -0.006377654062085143,
+        0.003429131447885733
+      ],
+      "excludes_zero": false,
+      "n_boot": 1000,
+      "n_tiles": 34,
+      "n": 68009,
+      "wilcoxon": {
+        "n_tiles": 33,
+        "median_delta": 0.0009277199598892172,
+        "p_value": 0.8462361565325409
+      },
+      "macro_f1_left": 0.15548435553602336,
+      "macro_f1_right": 0.15674214591456567
+    },
+    "date_limited_conditional": {
+      "estimate": 0.0013621223373373875,
+      "ci95": [
+        -0.002564450885407824,
+        0.007316746705841222
+      ],
+      "excludes_zero": false,
+      "n_boot": 1000,
+      "n_tiles": 34,
+      "n": 68009,
+      "wilcoxon": {
+        "n_tiles": 33,
+        "median_delta": 0.004435924529394397,
+        "p_value": 0.06256920890882611
+      },
+      "macro_f1_left": 0.1166604181333639,
+      "macro_f1_right": 0.11529829579602652
+    }
+  },
+  "month_simulated": {
+    "m3": {
+      "estimate": 0.011419519936623976,
+      "ci95": [
+        0.005537154863670294,
+        0.016730675113569626
+      ],
+      "excludes_zero": true,
+      "n_boot": 1000,
+      "n_tiles": 34,
+      "n": 68009,
+      "wilcoxon": {
+        "n_tiles": 33,
+        "median_delta": 0.010556503881947343,
+        "p_value": 0.056482803755047176
+      },
+      "macro_f1_left": 0.09671021193341023,
+      "macro_f1_right": 0.08529069199678625
+    },
+    "m6": {
+      "estimate": 0.008252625826530371,
+      "ci95": [
+        0.0044337247624597325,
+        0.013707718583069165
+      ],
+      "excludes_zero": true,
+      "n_boot": 1000,
+      "n_tiles": 34,
+      "n": 68009,
+      "wilcoxon": {
+        "n_tiles": 33,
+        "median_delta": 0.0049970724616323625,
+        "p_value": 0.017816054867580533
+      },
+      "macro_f1_left": 0.12796786150517733,
+      "macro_f1_right": 0.11971523567864696
+    },
+    "m8": {
+      "estimate": -0.0025522505962075615,
+      "ci95": [
+        -0.00842596609049808,
+        0.005023170586962868
+      ],
+      "excludes_zero": false,
+      "n_boot": 1000,
+      "n_tiles": 34,
+      "n": 68009,
+      "wilcoxon": {
+        "n_tiles": 33,
+        "median_delta": -0.00043720752022657905,
+        "p_value": 0.9297692913096398
+      },
+      "macro_f1_left": 0.15566134933300765,
+      "macro_f1_right": 0.15821359992921522
+    },
+    "m10": {
+      "estimate": 0.002873199607363597,
+      "ci95": [
+        -0.0033790957831904703,
+        0.009315109364511902
+      ],
+      "excludes_zero": false,
+      "n_boot": 1000,
+      "n_tiles": 34,
+      "n": 68009,
+      "wilcoxon": {
+        "n_tiles": 33,
+        "median_delta": -0.0014167770190704476,
+        "p_value": 0.7914111448917538
+      },
+      "macro_f1_left": 0.1643295383655549,
+      "macro_f1_right": 0.1614563387581913
+    },
+    "m12": {
+      "estimate": -0.00197780800910613,
+      "ci95": [
+        -0.006820427619922286,
+        0.0019075956286662883
+      ],
+      "excludes_zero": false,
+      "n_boot": 1000,
+      "n_tiles": 34,
+      "n": 68009,
+      "wilcoxon": {
+        "n_tiles": 33,
+        "median_delta": -0.0038010999045519633,
+        "p_value": 0.3214736534282565
+      },
+      "macro_f1_left": 0.1589744975760091,
+      "macro_f1_right": 0.16095230558511522
+    }
+  }
+}

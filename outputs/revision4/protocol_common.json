@@ -1,0 +1,107 @@
+{
+  "n": 5791,
+  "test_tiles": [
+    "T30UYA",
+    "T30UYU",
+    "T31TGK",
+    "T31TGM",
+    "T31UCR"
+  ],
+  "definition": "The same non-overlapping segments in the original five test tiles. A was trained on every segment in the original training tiles. B was trained on the non-overlapping segments in those tiles. C and D are the published acquisition-fold predictions, restricted to these segments. C uses the interval-weighted Gaussian and D the measured Sentinel-2A response.",
+  "A": {
+    "estimate": 0.04215767837225656,
+    "ci95": [
+      0.020616274984974092,
+      0.08310240271667446
+    ],
+    "excludes_zero": true,
+    "n_boot": 1000,
+    "n_tiles": 5,
+    "n": 5791,
+    "macro_f1_hsi": 0.1984791008715504,
+    "macro_f1_sim": 0.15632142249929384,
+    "wilcoxon": {
+      "n_tiles": 5,
+      "median_delta": null,
+      "p_value": null
+    }
+  },
+  "B": {
+    "estimate": 0.05497237607519362,
+    "ci95": [
+      0.037020542296194364,
+      0.0694906049069757
+    ],
+    "excludes_zero": true,
+    "n_boot": 1000,
+    "n_tiles": 5,
+    "n": 5791,
+    "macro_f1_hsi": 0.2175385257687444,
+    "macro_f1_sim": 0.1625661496935508,
+    "wilcoxon": {
+      "n_tiles": 5,
+      "median_delta": null,
+      "p_value": null
+    }
+  },
+  "C": {
+    "estimate": 0.018100053289837242,
+    "ci95": [
+      0.009904649636024415,
+      0.022591117587359225
+    ],
+    "excludes_zero": true,
+    "n_boot": 1000,
+    "n_tiles": 5,
+    "n": 5791,
+    "macro_f1_hsi": 0.12862660207244295,
+    "macro_f1_sim": 0.1105265487826057,
+    "wilcoxon": {
+      "n_tiles": 5,
+      "median_delta": null,
+      "p_value": null
+    }
+  },
+  "D": {
+    "estimate": 0.014064406650190694,
+    "ci95": [
+      -0.00448217699779363,
+      0.019858593097682592
+    ],
+    "excludes_zero": false,
+    "n_boot": 1000,
+    "n_tiles": 5,
+    "n": 5791,
+    "macro_f1_hsi": 0.12862660207244295,
+    "macro_f1_sim": 0.11456219542225225,
+    "wilcoxon": {
+      "n_tiles": 5,
+      "median_delta": null,
+      "p_value": null
+    }
+  },
+  "design_C_minus_B": {
+    "estimate": -0.036872322785356376,
+    "ci95": [
+      -0.048053296885185434,
+      -0.019086535461671744
+    ],
+    "excludes_zero": true,
+    "n_boot": 1000,
+    "n_tiles": 5,
+    "n_finite": 1000,
+    "n": 5791
+  },
+  "srf_D_minus_C": {
+    "estimate": -0.004035646639646548,
+    "ci95": [
+      -0.02265441670247273,
+      0.0041762555970912135
+    ],
+    "excludes_zero": false,
+    "n_boot": 1000,
+    "n_tiles": 5,
+    "n_finite": 1000,
+    "n": 5791
+  }
+}

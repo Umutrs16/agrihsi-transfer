@@ -1,0 +1,86 @@
+dataset,level,class_id,source_name,display_name,parent_or_note,primary_class,n_segments_or_spectra,n_tiles_or_land_users
+French H2Crop,2,1,salads lettuce leaf vegetables,Salads lettuce leaf vegetables,Arable crops,0,50,7
+French H2Crop,2,2,cereal,Cereals,Arable crops,1,12899,32
+French H2Crop,2,3,tree wood forest,Forest and woodland,Forest and woodland,1,1005,25
+French H2Crop,2,4,nurseries nursery,Nurseries,Permanent crops,1,144,11
+French H2Crop,2,5,fodder roots,Fodder roots,Arable crops,1,100,15
+French H2Crop,2,6,plants harvested green,Plants harvested green,Arable crops,1,11598,33
+French H2Crop,2,7,capsicum,Capsicum,Arable crops,0,9,1
+French H2Crop,2,8,nuts,Nuts,Permanent crops,1,646,14
+French H2Crop,2,9,legumes dried pulses protein crops,Dried pulses,Arable crops,1,2399,29
+French H2Crop,2,10,industrial nonfood crops,Industrial crops,Arable crops,1,4906,31
+French H2Crop,2,11,fennel,Fennel,Arable crops,0,6,2
+French H2Crop,2,13,potatoes,Potatoes,Arable crops,1,420,22
+French H2Crop,2,14,alliums,Alliums,Arable crops,1,102,11
+French H2Crop,2,15,fallow land not crop,Fallow land,Arable crops,1,1499,25
+French H2Crop,2,16,root vegetables,Root vegetables,Arable crops,1,397,16
+French H2Crop,2,17,olive plantations,Olive plantations,Permanent crops,0,1102,2
+French H2Crop,2,18,vineyards wine vine rebland grapes,Vineyards,Permanent crops,1,4356,17
+French H2Crop,2,19,pseudocereal,Pseudocereals,Arable crops,1,122,19
+French H2Crop,2,20,tomato,Tomato,Arable crops,0,56,3
+French H2Crop,2,21,soy soybeans,Soybean,Arable crops,1,535,20
+French H2Crop,2,22,artichoke,Artichoke,Arable crops,0,90,3
+French H2Crop,2,23,sage chia,Sage chia,Arable crops,0,11,1
+French H2Crop,2,24,unmaintained,Unmaintained land,Unmaintained land,1,3032,30
+French H2Crop,2,25,other arable land crops,Other arable land crops,Arable crops,0,25,3
+French H2Crop,2,26,orchards fruits,Orchards,Permanent crops,1,1481,23
+French H2Crop,2,27,fresh vegetables,Fresh vegetables,Arable crops,1,308,25
+French H2Crop,2,28,unspecified permanent crops,Unspecified permanent crops,Permanent crops,0,99,15
+French H2Crop,2,29,truffle,Truffle,Other crops,1,332,6
+French H2Crop,2,30,pasture meadow grassland grass,Grassland,Grassland,1,19613,34
+French H2Crop,2,31,berries berry species,Berries berry species,Permanent crops,0,25,9
+French H2Crop,2,32,flowers ornamental plants,Flowers ornamental plants,Arable crops,0,20,9
+French H2Crop,2,33,aubergine eggplant,Aubergine eggplant,Arable crops,0,10,1
+French H2Crop,2,34,brassicaceae cruciferae,Brassicaceae,Arable crops,1,287,10
+French H2Crop,2,35,cucurbits,Cucurbits,Arable crops,1,286,11
+French H2Crop,2,36,strawberries,Strawberries,Arable crops,0,39,9
+French H2Crop,3,1,tree wood forest,Forest and woodland,Forest and woodland,,1005,
+French H2Crop,3,3,fodder roots,Fodder roots,Fodder roots,,100,
+French H2Crop,3,4,barley,Barley,Cereals,,2434,
+French H2Crop,3,5,melon,Melon,Cucurbits,,118,
+French H2Crop,3,8,triticale,Triticale,Cereals,,927,
+French H2Crop,3,10,brassica oleracea cabbage,Cabbage,Brassicaceae,,274,
+French H2Crop,3,11,vineyards wine vine rebland grapes,Vineyards,Vineyards,,4356,
+French H2Crop,3,15,poaceae grasses,Grasses (Poaceae),Plants harvested green,,162,
+French H2Crop,3,17,unmaintained,Unmaintained land,Unmaintained land,,3032,
+French H2Crop,3,19,oats,Oats,Cereals,,236,
+French H2Crop,3,22,rye,Rye,Cereals,,111,
+French H2Crop,3,23,other dry pulses,Other dried pulses,Dried pulses,,1884,
+French H2Crop,3,25,grain maize corn popcorn,Grain maize,Cereals,,2621,
+French H2Crop,3,28,rapeseed rape,Rapeseed,Industrial crops,,1836,
+French H2Crop,3,30,nurseries nursery,Nurseries,Nurseries,,144,
+French H2Crop,3,31,temporary grass,Temporary grassland,Plants harvested green,,6088,
+French H2Crop,3,32,beans,Beans,Dried pulses,,128,
+French H2Crop,3,33,buckwheat,Buckwheat,Pseudocereals,,122,
+French H2Crop,3,36,pasture meadow grassland grass,Pasture and meadow,Grassland,,19613,
+French H2Crop,3,39,peas,Peas,Dried pulses,,250,
+French H2Crop,3,40,millet sorghum,Millet and sorghum,Cereals,,206,
+French H2Crop,3,41,onobrychis sainfoins,Sainfoin,Industrial crops,,194,
+French H2Crop,3,42,unspecified orchards fruits,"Orchards, unspecified",Orchards,,1434,
+French H2Crop,3,46,potatoes,Potatoes,Potatoes,,420,
+French H2Crop,3,47,walnuts,Walnuts,Nuts,,630,
+French H2Crop,3,48,fallow land not crop,Fallow land,Fallow land,,1499,
+French H2Crop,3,49,soy soybeans,Soybean,Soybean,,535,
+French H2Crop,3,50,common soft wheat,Soft wheat,Cereals,,5429,
+French H2Crop,3,51,flax linseed,Flax,Industrial crops,,406,
+French H2Crop,3,54,legumes harvested green,Legumes harvested green,Plants harvested green,,2282,
+French H2Crop,3,56,fresh vegetables,Fresh vegetables,Fresh vegetables,,308,
+French H2Crop,3,59,durum hard wheat,Durum wheat,Cereals,,476,
+French H2Crop,3,62,beetroot beets,Beet,Root vegetables,,358,
+French H2Crop,3,64,pumpkin squash gourd,Pumpkin and squash,Cucurbits,,132,
+French H2Crop,3,67,green silo maize,Silage maize,Plants harvested green,,3066,
+French H2Crop,3,75,aromatic medicinal culinary plants spices herbs,Aromatic and medicinal plants,Industrial crops,,828,
+French H2Crop,3,76,truffle,Truffle,Truffle,,332,
+French H2Crop,3,78,unspecified cereals,"Cereals, unspecified",Cereals,,334,
+French H2Crop,3,79,sunflower,Sunflower,Industrial crops,,1524,
+French H2Crop,3,80,chickpeas,Chickpeas,Dried pulses,,101,
+Czech EnMAP table,SAMAS group,0,ozimé obiloviny,Winter cereals,shared by both dates,1,3587,451
+Czech EnMAP table,SAMAS group,1,trávy a pícniny,Grasses and forage,shared by both dates,1,4385,604
+Czech EnMAP table,SAMAS group,2,slunečnice (vč. topinamburu),"Sunflower, including Jerusalem artichoke",,1,529,136
+Czech EnMAP table,SAMAS group,3,kukuřice,Maize,shared by both dates,1,2076,312
+Czech EnMAP table,SAMAS group,4,jarní obiloviny,Spring cereals,shared by both dates,1,1221,306
+Czech EnMAP table,SAMAS group,5,ozimá řepka (vč. řepice),"Winter rapeseed, including turnip rape",,1,417,97
+Czech EnMAP table,SAMAS group,6,luskoviny,Legumes,shared by both dates,1,527,147
+Czech EnMAP table,SAMAS group,7,zelenina,Vegetables,,1,348,106
+Czech EnMAP table,SAMAS group,8,brambory,Potatoes,shared by both dates,1,290,191
+Czech EnMAP table,SAMAS group,9,řepa,Beet,,1,111,53

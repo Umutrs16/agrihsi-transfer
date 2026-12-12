@@ -1,0 +1,92 @@
+{
+  "n_windows": 16344,
+  "n_tiles": 34,
+  "n_acquisitions": 112,
+  "zones": {
+    "30": 2847,
+    "31": 11089,
+    "32": 2408
+  },
+  "years": {
+    "2022": 14078,
+    "2023": 2266
+  },
+  "months": {
+    "5": 311,
+    "6": 16033
+  },
+  "n_after_swir_change": 0,
+  "swir_change_date": 20230705,
+  "n_locations_in_multiple_years_if_xy_is_stable": 229,
+  "tile_assignment": {
+    "mode": "grouped_holdout",
+    "seed": 20261210,
+    "fractions": {
+      "test": 0.15,
+      "val": 0.15,
+      "train": "remainder"
+    },
+    "train": [
+      "T30TXP",
+      "T30TXQ",
+      "T30TXR",
+      "T30TXS",
+      "T30TXT",
+      "T30TYS",
+      "T30TYT",
+      "T30UVU",
+      "T30UVV",
+      "T30UXU",
+      "T30UYV",
+      "T31TFJ",
+      "T31TFK",
+      "T31TFL",
+      "T31TFM",
+      "T31TGL",
+      "T31TGN",
+      "T31UCQ",
+      "T31UDS",
+      "T31UGQ",
+      "T32TLS",
+      "T32TLT",
+      "T32ULU",
+      "T32ULV"
+    ],
+    "val": [
+      "T30TYR",
+      "T30UWU",
+      "T30UWV",
+      "T31TFN",
+      "T31UGP"
+    ],
+    "test": [
+      "T30UYA",
+      "T30UYU",
+      "T31TGK",
+      "T31TGM",
+      "T31UCR"
+    ],
+    "n_tiles": 34
+  },
+  "official_overlap_any_date": {
+    "same_acquisition": false,
+    "split_a": "train",
+    "split_b": "test",
+    "n_b": 2216,
+    "n_overlap": 2214,
+    "fraction": 0.9990974729241877
+  },
+  "official_overlap_same_acquisition": {
+    "same_acquisition": true,
+    "split_a": "train",
+    "split_b": "test",
+    "n_b": 2216,
+    "n_overlap": 2175,
+    "fraction": 0.9814981949458483
+  },
+  "official_counts": {
+    "train": 12016,
+    "val": 2112,
+    "test": 2216
+  }
+}

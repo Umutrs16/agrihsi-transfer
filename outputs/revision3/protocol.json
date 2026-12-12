@@ -1,0 +1,95 @@
+{
+  "fixed_rules": "A\u2013D use the revision claim model, the 22 well-supported classes, and the interval-weighted Gaussian on the water-window map. A and B use the frozen five-tile holdout. C and D are the published acquisition-fold results.",
+  "ladder": {
+    "A": {
+      "estimate": 0.038745445726577954,
+      "ci95": [
+        0.032254227199401464,
+        0.04251511565899346
+      ],
+      "excludes_zero": true,
+      "n_boot": 1000,
+      "n_tiles": 5,
+      "n": 31013,
+      "macro_f1_hsi": 0.18836557150714245,
+      "macro_f1_sim": 0.1496201257805645
+    },
+    "A_on_common_test_segments": {
+      "estimate": 0.04215767837225656,
+      "ci95": [
+        0.020616274984974092,
+        0.08310240271667446
+      ],
+      "excludes_zero": true,
+      "n_boot": 1000,
+      "n_tiles": 5,
+      "n": 5791,
+      "macro_f1_hsi": 0.1984791008715504,
+      "macro_f1_sim": 0.15632142249929384
+    },
+    "B": {
+      "estimate": 0.05497237607519362,
+      "ci95": [
+        0.037020542296194364,
+        0.0694906049069757
+      ],
+      "excludes_zero": true,
+      "n_boot": 1000,
+      "n_tiles": 5,
+      "n": 5791,
+      "macro_f1_hsi": 0.2175385257687444,
+      "macro_f1_sim": 0.1625661496935508
+    },
+    "C_gaussian_acquisition_folds": {
+      "estimate": 0.007406093877423026,
+      "ci95": [
+        0.0013917232565763085,
+        0.019999445958621898
+      ],
+      "excludes_zero": true,
+      "n_boot": 1000,
+      "n_tiles": 34,
+      "wilcoxon": {
+        "n_tiles": 33,
+        "median_delta": 0.012875055380538958,
+        "p_value": 0.0032893693681007763
+      },
+      "n": 68009,
+      "label_set": "well_supported"
+    },
+    "D_measured_s2a_acquisition_folds": {
+      "estimate": 0.0036313452095612653,
+      "ci95": [
+        -0.0015966356820624947,
+        0.015056907895305708
+      ],
+      "excludes_zero": false,
+      "n_boot": 1000,
+      "n_tiles": 34,
+      "wilcoxon": {
+        "n_tiles": 33,
+        "median_delta": 0.008909027662527852,
+        "p_value": 0.15032372678920086
+      },
+      "n": 68009,
+      "label_set": "well_supported"
+    }
+  },
+  "v1_reproduction_not_a_ladder_step": {
+    "estimate": {
+      "estimate": 0.038945212129703644,
+      "ci95": [
+        0.03397092250554711,
+        0.0461360169818206
+      ],
+      "excludes_zero": true,
+      "n_boot": 1000,
+      "n_tiles": 5,
+      "n": 31013,
+      "macro_f1_hsi": 0.16236182894534698,
+      "macro_f1_sim": 0.12341661681564334
+    },
+    "published_v1_estimate": 0.038945212129703644,
+    "note": "Seed 0, sum-normalised Gaussian, and classes with at least 50 training segments. It is a recovery check, not a paired step of A\u2013D."
+  }
+}
