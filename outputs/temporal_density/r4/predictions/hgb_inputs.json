@@ -1,0 +1,16 @@
+{
+  "daily_inputs.parquet": "4e11b31eba558f0290d6a130e0ad18037869bd393189dea812a5bd188a63702f",
+  "hsi": "24acd751823ba8db746e2f522337d2a7abd3c74d94433e77d9b3d381be666598",
+  "msi_fold0": "9518b79046c9d4ed999080e595383bba1c248eab4e9fe3dd6f8e7ba5c8c04d4f",
+  "msi_fold1": "9518b79046c9d4ed999080e595383bba1c248eab4e9fe3dd6f8e7ba5c8c04d4f",
+  "msi_fold2": "9518b79046c9d4ed999080e595383bba1c248eab4e9fe3dd6f8e7ba5c8c04d4f",
+  "msi_fold3": "9518b79046c9d4ed999080e595383bba1c248eab4e9fe3dd6f8e7ba5c8c04d4f",
+  "msi_fold4": "9518b79046c9d4ed999080e595383bba1c248eab4e9fe3dd6f8e7ba5c8c04d4f",
+  "scene_features.npz": "87a61c04293f4cd1fc598f893df829948cbe358ea6ad3dea9f3e4a84a7a022b6",
+  "segment_index.parquet": "d6072b8a9d3eaf9473940c626d49ce08976dcba09bf2c9b95797b29f74858cb8",
+  "selected_dates.parquet": "0b9db744fab736117767928bf9ae959e30580145685517a5d777a48c62cab989",
+  "transformer_annual_T3_four_per_month_TH_seed42.npy": "f0e33ddee5934990d0486c4b6b38f858f4c7bcb2562c17ca71074fcce75ced15",
+  "transformer_annual_T3_four_per_month_T_seed42.npy": "d717bcdfd1742ccb26d5662c14e2a3dc973cd3384a2760d0de47af37248b3908",
+  "transformer_enmap_T3_four_per_month_TH_seed42.npy": "36b1a3e785d466a56ddaab9bf3a3b00869e7e23de5bb5b09fe0db723090b8c59",
+  "transformer_enmap_T3_four_per_month_T_seed42.npy": "63bd7d6753f13f200ffa564028f036f3fa799e10b2ffdcff43390450d692f61b"
+}

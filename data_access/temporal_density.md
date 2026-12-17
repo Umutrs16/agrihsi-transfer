@@ -132,3 +132,38 @@ The Transformer uses PyTorch 2.11.0 with CUDA when available. Random seeds are f
 fits need not be bit-identical across devices or package builds. The archived prediction panel is the
 reference for reproducing the reported statistics. To repeat that check against the original rather than
 a freshly fitted panel, use an untouched distribution as in step 1.
+
+## 4. Fixed slots, completed four-date sequences and coverage
+
+These checks use the same segments and do not replace the original panel. T3 keeps at most four dates
+in each month. That selection tests observation density; it does not reconstruct the compositing rules
+of the source archive. T3f writes those same HGB observations into fixed calendar bins. The Transformer
+T3 sequence uses seeds 42, 123 and 2026 and includes the simulated multispectral control. The original
+seed-42 T and TH predictions are reused.
+
+Offline, from the released files:
+
+```powershell
+python scripts/score_sampling.py
+python scripts/score_support_gains.py
+python scripts/audit_scene_coverage.py
+```
+
+`score_sampling.py` replays paired estimates, seasonal-extent contrasts, coverage restrictions and
+acquisition-group omissions. Omitting group 3 resamples the 17 remaining tiles. `score_support_gains.py`
+recomputes conditional gains on the label sets in `r4/evaluation_sets.csv`. `audit_scene_coverage.py`
+rebuilds coverage and slot-placement summaries from `r4/coverage_fractions.parquet`. Each command
+writes only under a `recomputed/` directory.
+
+Optional refitting belongs in a separate copy that already has `scene_features.npz`, the daily inputs
+and the original T3 predictions. It does not upload labels or predictions.
+
+```powershell
+python scripts/fit_sampling_controls.py hgb
+python scripts/fit_sampling_controls.py transformer
+python scripts/audit_scene_coverage.py --build
+python scripts/score_sampling.py --build
+```
+
+`--build` for coverage reads local segment polygons and scene exports, and public scene footprints
+from Earth Engine. The cached footprints and raw exports are not part of this repository.

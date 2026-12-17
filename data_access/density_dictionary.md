@@ -61,7 +61,8 @@ means. Ph denotes 121 summaries of all qualifying granules (Table S31).
 - `audit/transformer_by_seed.csv`: pooled held-out scores and contrasts by training seed.
   `audit/transformer_folds.csv`: test segment count `n`, present evaluation classes `n_labels`, scores
   and paired differences for each seed and fold. Pooled macro-F1 is not the mean of the fold scores.
-  T3 has only seed 42 and no TM control; no T3 conditional gain is estimated.
+  In this original panel, T3 has only seed 42 and no TM control. The completed three-seed T3
+  panel, including TM, is in `r4/` and is not part of these original tables.
 - `audit/hgb_leave_group.csv`: annual T4g − T1 for T after omitting predictions from the specified
   group, with no refitting. `audit/hgb_class_gains.csv`: exploratory class-level TH − TM.
 
@@ -101,6 +102,36 @@ models fixed; it does not account for random training variation, other acquisiti
   `r` is the median over variable bands of across-segment Pearson correlations for at least eight
   segments. `audit/radiometry.json` summarises window–date medians before and from 25 January 2022.
   `shifted_bias` subtracts 0.1 from the stored values only for a diagnostic. No correction was fitted.
+
+## Completed four-date, fixed-slot and coverage results
+
+`r4/` keeps the original 66,981 segments and adds vectors that were not in the first scene-level panel.
+No class was relabelled and no low-coverage record was removed before fitting.
+
+- `r4/predictions/`: held-out class IDs for the additional fits. Transformer T3 uses seeds 42, 123 and 2026
+  for T, TM and TH, annually and through the EnMAP date. The original seed-42 T and TH vectors stay in
+  `audit/oof_panel.parquet` and are not repeated here. HGB T3f uses seed 20261210. Each `.json` stores the
+  SHA-256 and macro-F1 of the adjacent `.npy`. `*_inputs.json` stores hashes of the spectral inputs used
+  for those fits; the spectra themselves are not included.
+- `r4/oof_panel.parquet`: the original panel plus the 20 additional prediction columns.
+- `r4/estimates.csv`, `transformer_by_seed.csv` and `transformer_folds.csv`: the same measures as the
+  original tables, now including T3f and the completed T3 conditional gain. T3f uses the same dates,
+  images and spectra as packed T3, written into fixed calendar bins.
+- `r4/extent.csv`: conditional gain through the EnMAP date minus the annual conditional gain.
+- `r4/coverage_fractions.parquet`: segment–granule records whose footprint coverage C or clear fraction Q
+  is not 1. Missing records in this sparse file are exactly 1. `coverage_summary.csv` and
+  `coverage_by_segment.parquet` are the aggregates. `slot_placement.csv` counts T3 dates that move when
+  packed positions are replaced by calendar bins.
+- `r4/sampling_influence.csv` and `coverage_gains.csv`: rescoring of stored predictions. `omit3` draws
+  the 17 tiles that remain after acquisition group 3 is removed. It does not draw from the original 31
+  and does not refit the models.
+- `r4/evaluation_sets.csv` and `support_by_fold.csv`: label sets defined from training support before
+  looking at scores. `label_scores.csv` gives absolute scores. `support_gains.csv` gives T, TM, TH and
+  the conditional gain for the annual and date-limited Transformer on those sets. The 11-class set requires
+  at least 50 fitting segments in every located fold after the monitoring tile is removed.
+
+T3 selects at most four dates in a month. That selection tests observation density. It does not
+reconstruct the compositing rules of the H2Crop archive.
 
 Source products: H2Crop (Li et al., doi:10.1016/j.rse.2026.115525); modified Copernicus Sentinel
 data (2022–2023) and Google Cloud Score+ for Sentinel-2 via Earth Engine. The source products and

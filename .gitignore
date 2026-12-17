@@ -19,3 +19,9 @@ token.json
 /outputs/temporal_density/audit/predictions/
 /outputs/temporal_density/audit/daily_inputs.parquet
 /outputs/temporal_density/audit/*.partial
+!/outputs/temporal_density/r4/
+!/outputs/temporal_density/r4/**
+/outputs/temporal_density/r4/recomputed/
+/outputs/temporal_density/r4/recomputed/**
+/outputs/temporal_density/r4/private/
+/outputs/temporal_density/r4/private/**

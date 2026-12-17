@@ -28,7 +28,7 @@ INDEX = ["segment_id", "window", "tile_id", "year", "level2", "fold", "enmap_dat
 N_BOOT = 2000
 
 
-def specifications(controls):
+def specifications(controls, *, complete=False):
     for model in ("HGB", "Transformer"):
         for mode in MODES:
             for protocol in NAMES:
@@ -39,13 +39,16 @@ def specifications(controls):
                 if model == "Transformer":
                     if protocol not in ("T1", "T3", "T4g", "T4d"):
                         continue
-                    seeds, reps = ((42,), ("T", "TH")) if protocol == "T3" else (SEEDS, BASE)
+                    preliminary = protocol == "T3" and not complete
+                    seeds, reps = ((42,), ("T", "TH")) if preliminary else (SEEDS, BASE)
                 else:
                     seeds = (20261210,)
                     reps = ("T",) if protocol in ("X", "Ph") else BASE
                     if protocol not in ("T4d", "X", "Ph"):
                         reps = (*reps, "TPCA")
                 yield model, mode, protocol, seeds, reps
+                if complete and model == "HGB" and protocol == "T3":
+                    yield model, mode, "T3f", (20261210,), BASE
 
 
 def prediction(model, mode, protocol, seed, rep, folds):
@@ -151,6 +154,16 @@ def contrasts(scores):
                                            -out["T1-" + top, "I_density"], atol=1e-14)
                 np.testing.assert_allclose(sum(out[k, "temporal"] for k in steps),
                                            out[top + "-T1", "temporal"], atol=1e-14)
+    if ("T3f", "TM") in scores or (("T2", "T") not in scores and ("T3", "TM") in scores):
+        steps = (("T3f", "T3"), ("T4d", "T3f")) if ("T3f", "T") in scores else (
+            ("T3", "T1"), ("T4d", "T3"), ("T4g", "T3"))
+        for a, b in steps:
+            out[f"{a}-{b}", "temporal"] = diff(scores[a, "T"], scores[b, "T"])
+            out[f"{a}-{b}", "conditional_change"] = diff(out[a, "conditional"], out[b, "conditional"])
+        low, high = steps[0][1], steps[1][0]
+        for single, change in (("T", "temporal"), ("conditional", "conditional_change")):
+            np.testing.assert_allclose(sum(out[f"{a}-{b}", change] for a, b in steps[:2]),
+                                       out[high, single] - out[low, single], atol=1e-14)
     if ("S", "T") in scores:
         for a, b in (("S", "T5"), ("T0", "T6"), ("T4g", "T6"), ("T3", "S"), ("T3", "X"), ("X", "S")):
             if (a, "T") in scores and (b, "T") in scores:
@@ -188,7 +201,7 @@ def hgb_sensitivities(panel, labels, directory):
     return influence
 
 
-def evaluate(panel, labels, controls, directory):
+def evaluate(panel, labels, controls, directory, *, complete=False):
     manifest = pd.read_csv(ROOT / "outputs/revision/spatial_fold_manifest.csv").set_index("tile")
     if not panel.segment_id.is_unique or panel[INDEX].isna().any().any():
         raise ValueError("invalid common segment key")
@@ -198,7 +211,7 @@ def evaluate(panel, labels, controls, directory):
     y, tile, fold = panel.level2.to_numpy(), panel.tile_id.to_numpy(), panel.fold.to_numpy()
     sampler = TileDraws(y, tile, labels, n_boot=N_BOOT)
     groups, fold_rows, all_rows, individual = {}, [], [], []
-    for model, mode, protocol, seeds, reps in specifications(controls):
+    for model, mode, protocol, seeds, reps in specifications(controls, complete=complete):
         data = groups.setdefault((model, mode), {})
         for rep in reps:
             data[protocol, rep] = np.stack([sampler.score(panel[col(model, mode, protocol, rep, seed)].to_numpy())
@@ -220,7 +233,7 @@ def evaluate(panel, labels, controls, directory):
             key = dict(model=model, cutoff=mode, protocol=quantity, measure=measure)
             all_rows.append({**key, **summarize(effects)})
             if model == "Transformer":
-                for seed, row in zip((42,) if quantity == "T3" else SEEDS, effects, strict=True):
+                for seed, row in zip((42,) if quantity == "T3" and not complete else SEEDS, effects, strict=True):
                     individual.append({**key, "seed": seed, **summarize(row)})
     results = pd.DataFrame(all_rows)
     if results.duplicated(["model", "cutoff", "protocol", "measure"]).any():
@@ -274,6 +287,11 @@ def main():
     mode.add_argument("--base-only", action="store_true", help="Audit original fits separately.")
     mode.add_argument("--from-panel", action="store_true", help="Recompute without raw inputs or refitting.")
     args = parser.parse_args()
+    if (AUDIT / "extent.csv").exists() and not args.base_only:
+        if not args.from_panel:
+            parser.error("Released panel protected. Use --from-panel or rebuild in a separate working copy.")
+        from score_sampling import replay
+        return replay(AUDIT)
     directory = AUDIT / ("base" if args.base_only else "recomputed") if args.base_only or args.from_panel else AUDIT
     directory.mkdir(parents=True, exist_ok=True)
     protocol = json.loads((ROOT / "outputs/revision/revision_results.json").read_text(encoding="utf-8"))

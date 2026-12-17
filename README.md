@@ -1,14 +1,15 @@
-# The conditional value of imaging spectroscopy for crop mapping: Spectral representation, temporal information and evaluation design
+# The conditional value of imaging spectroscopy for crop mapping: Spectral representation, temporal sampling and evaluation design
 
 Analysis code, spectral metadata, out-of-fold predictions and result tables for this study.
 Repository: https://github.com/Umutrs16/agrihsi-transfer
 
 Input data are public and are downloaded from their original sources (`data_access/public_data_sources.md`).
 
-**Individual Sentinel-2 observations (Tables S23–S41).** See [the reproduction guide](data_access/temporal_density.md)
+**Individual Sentinel-2 observations.** See [the reproduction guide](data_access/temporal_density.md)
 and [data dictionary](data_access/density_dictionary.md). The 66,981-segment panel is a subset with reconstructed
 coordinates, not a second independent sample or a validation of absolute positional accuracy. The archived
-68,009-segment predictions and the Czech replication are separate analyses.
+68,009-segment predictions and the Czech replication are separate analyses. `outputs/temporal_density/r4/`
+adds the completed four-date Transformer, the fixed calendar-slot control, coverage rescoring and label-set gains.
 
 ## Contents
 
@@ -44,7 +45,8 @@ coordinates, not a second independent sample or a validation of absolute positio
 ├── src/agrihsi/                   analysis package
 ├── resources/                     class hierarchy and nominal EnMAP bands
 └── outputs/                       stored scores and predictions used by the scripts
-    └── temporal_density/audit/    scene IDs, selections, spatial audits and paired predictions
+    ├── temporal_density/audit/    scene IDs, selections, spatial audits and paired predictions
+    └── temporal_density/r4/       fixed-slot and completed four-date predictions, coverage and label-set scores
 ```
 
 ## Environment
@@ -64,11 +66,18 @@ From the repository root (PowerShell; on Unix use `export PYTHONPATH=src`):
 $env:PYTHONPATH='src'
 python scripts/verify_density_data.py
 python scripts/score_density_audit.py --from-panel
+python scripts/score_sampling.py
+python scripts/score_support_gains.py
+python scripts/audit_scene_coverage.py
 ```
 
-Neither command needs imagery, an account or model fitting. The first reconstructs the sample, date choices
-and shared calendar from derived records and checks spatial summaries. The second checks paired estimates,
-seed SDs, 2,000-draw intervals and fold scores against the released tables. Only `audit/recomputed/` is written.
+These commands need no imagery, account or model fitting. The first reconstructs the sample, date choices
+and shared calendar from derived records and checks spatial summaries. The second checks the original paired
+estimates, seed SDs, 2,000-draw intervals and fold scores. `score_sampling.py` replays the completed four-date
+Transformer, the fixed-slot control, coverage restrictions and acquisition-group omissions.
+`score_support_gains.py` recomputes conditional gains on the 22-, 13-, 12-, 11- and 18-class sets.
+`audit_scene_coverage.py` rebuilds the coverage and slot-placement summaries from the stored fractions.
+Replay output is written only under `recomputed/` directories.
 
 ## Reproducing the results
 
@@ -114,4 +123,4 @@ cached outputs and others replace them. Keep the frozen identifiers for the scen
 
 ## Citation
 
-Umut Hasan. The conditional value of imaging spectroscopy for crop mapping: Spectral representation, temporal information and evaluation design. Analysis code and derived predictions: https://github.com/Umutrs16/agrihsi-transfer
+Umut Hasan. The conditional value of imaging spectroscopy for crop mapping: Spectral representation, temporal sampling and evaluation design. Analysis code and derived predictions: https://github.com/Umutrs16/agrihsi-transfer
