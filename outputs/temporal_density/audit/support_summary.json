@@ -1,0 +1,12 @@
+{
+  "n_segments": 66981,
+  "granules": 5292568,
+  "dates": 3445604,
+  "annual_duplicates": 37722,
+  "cutoff_duplicates": 33672,
+  "shared": 555488,
+  "no_valid_shared": 3942,
+  "no_intersection": 2644,
+  "different_spectra": 35338,
+  "same_day_enmap": 41406
+}

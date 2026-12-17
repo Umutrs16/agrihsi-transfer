@@ -1,0 +1,22 @@
+code,protocol,target_observations,n_segments,n_zero,median,q25,q75,mean,median_missing_fraction_vs_target
+n_archive_months,T0: stored months,12.0,66981,0,12.0,12.0,12.0,12.0,0.0
+T1,T1: one per month,12.0,66981,0,11.0,10.0,12.0,10.97351487735328,0.08333333333333337
+T2,T2: two per month,24.0,66981,0,21.0,18.0,23.0,20.04408712918589,0.125
+T3,T3: four per month,48.0,66981,0,30.0,25.0,37.0,30.21043280930413,0.375
+T4g,T4g: valid granules,,66981,0,80.0,48.0,94.0,79.01595974977978,
+T4d,T4d: distinct dates,,66981,0,51.0,38.0,67.0,51.44151326495573,
+bins,T4g/d: occupied HGB bins,48.0,66981,0,30.0,25.0,37.0,30.21043280930413,0.375
+scheduled,Shared: scheduled images,48.0,66981,0,35.0,32.0,45.0,35.13573998596617,0.27083333333333337
+S,S: valid scheduled images,48.0,66981,3942,6.0,3.0,11.0,8.293217479583763,0.875
+S_months,S and X: occupied months,12.0,66981,3942,6.0,3.0,7.0,5.306594407369254,0.5
+X,X: matched selections,48.0,66981,3942,6.0,3.0,11.0,8.293217479583763,0.875
+T5,T5: finite composite months,12.0,66981,3183,6.0,3.0,7.0,5.549215449157224,0.5
+T6,T6: finite composite months,12.0,66981,0,12.0,11.0,12.0,11.397500783804363,0.0
+T1_enmap,T1: one per month,,66981,0,6.0,5.0,6.0,5.567563936041564,
+T2_enmap,T2: two per month,,66981,0,11.0,9.0,12.0,10.281467878950748,
+T3_enmap,T3: four per month,,66981,0,15.0,12.0,19.0,14.88732625669966,
+T4g_enmap,T4g: valid granules,,66981,0,37.0,24.0,47.0,38.20172884847942,
+T4d_enmap,T4d: distinct dates,,66981,0,25.0,18.0,31.0,24.674101610904586,
+bins_enmap,T4g/d: occupied HGB bins,,66981,0,15.0,12.0,19.0,14.88732625669966,
+max_gap_t4,Maximum annual gap (days),,66981,0,30.0,20.0,45.0,34.49142294083397,
+gap_before_enmap_days,Gap to EnMAP (days),,66981,41406,0.0,0.0,3.0,1.9011958615129663,

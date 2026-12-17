@@ -1,2 +1,21 @@
 __pycache__/
 *.pyc
+.pytest_cache/
+.env
+.env.*
+credentials*.json
+client_secret*.json
+service_account*.json
+token.json
+/resources/S2_SRF_v4.xlsx
+
+# Raw scene tables, local geometry, task records and training copies stay local.
+/outputs/temporal_density/*
+!/outputs/temporal_density/georeference_validation_sample.csv
+!/outputs/temporal_density/t5_scene_manifest.parquet
+!/outputs/temporal_density/audit/
+/outputs/temporal_density/audit/base/
+/outputs/temporal_density/audit/recomputed/
+/outputs/temporal_density/audit/predictions/
+/outputs/temporal_density/audit/daily_inputs.parquet
+/outputs/temporal_density/audit/*.partial

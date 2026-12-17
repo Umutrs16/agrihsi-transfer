@@ -5,6 +5,11 @@ Repository: https://github.com/Umutrs16/agrihsi-transfer
 
 Input data are public and are downloaded from their original sources (`data_access/public_data_sources.md`).
 
+**Individual Sentinel-2 observations (Tables S23–S41).** See [the reproduction guide](data_access/temporal_density.md)
+and [data dictionary](data_access/density_dictionary.md). The 66,981-segment panel is a subset with reconstructed
+coordinates, not a second independent sample or a validation of absolute positional accuracy. The archived
+68,009-segment predictions and the Czech replication are separate analyses.
+
 ## Contents
 
 ```
@@ -14,6 +19,8 @@ Input data are public and are downloaded from their original sources (`data_acce
 ├── environment.yml                software versions used for the results
 ├── configs/default.json           archive URL and checksums of H2Crop, classifier settings
 ├── data_access/public_data_sources.md
+├── data_access/temporal_density.md        scene exports, archive inputs and fitting order
+├── data_access/density_dictionary.md      keys, observation units and paired contrasts
 ├── metadata/
 │   ├── wavelength_assignments.csv        mission band and centre of each stored band under W1-W8
 │   ├── wavelength_assignment_codes.csv   definition of W1-W8
@@ -27,8 +34,9 @@ Input data are public and are downloaded from their original sources (`data_acce
 ├── results/
 │   ├── main_results.csv           paired contrasts with unrounded values
 │   ├── sensitivity_analysis.csv   classifier, wavelength, shift, cloud, protocol, group and class-support analyses
-│   └── supplementary_results.csv  supplementary tables in long format
+│   └── supplementary_results.csv  archive and Czech supplementary results in long format
 ├── scripts/
+│   ├── *.py                       individual observations, coordinate checks and re-scoring
 │   ├── data_preprocessing/        checksum, extraction, segment cache, cloud-masked spectra, band table
 │   ├── spectral_simulation/       response weights and simulated-versus-stored agreement
 │   ├── model_training/            out-of-fold fits (French design and Czech replication)
@@ -36,6 +44,7 @@ Input data are public and are downloaded from their original sources (`data_acce
 ├── src/agrihsi/                   analysis package
 ├── resources/                     class hierarchy and nominal EnMAP bands
 └── outputs/                       stored scores and predictions used by the scripts
+    └── temporal_density/audit/    scene IDs, selections, spatial audits and paired predictions
 ```
 
 ## Environment
@@ -47,6 +56,20 @@ conda activate agrihsi-transfer
 
 The results were produced with Python 3.13.5 on Windows. CatBoost uses a GPU when one is available.
 
+### Offline checks for individual observations
+
+From the repository root (PowerShell; on Unix use `export PYTHONPATH=src`):
+
+```powershell
+$env:PYTHONPATH='src'
+python scripts/verify_density_data.py
+python scripts/score_density_audit.py --from-panel
+```
+
+Neither command needs imagery, an account or model fitting. The first reconstructs the sample, date choices
+and shared calendar from derived records and checks spatial summaries. The second checks paired estimates,
+seed SDs, 2,000-draw intervals and fold scores against the released tables. Only `audit/recomputed/` is written.
+
 ## Reproducing the results
 
 1. Download the inputs (`data_access/public_data_sources.md`) and set `AGRIHSI_H2CROP` and `AGRIHSI_EO4AMS`.
@@ -57,7 +80,8 @@ The results were produced with Python 3.13.5 on Windows. CatBoost uses a GPU whe
 6. `python scripts/statistical_analysis/export_predictions.py` rewrites `predictions/` and `metadata/` after checking
    the recomputed macro-F1 values against `outputs/`.
 
-Each stage writes under `outputs/` and reuses a stored file when it is present; delete a file to recompute it.
+These steps concern the archive and Czech analyses. Work in a separate copy when refitting: some steps reuse
+cached outputs and others replace them. Keep the frozen identifiers for the scene-level checks.
 
 `python scripts/statistical_analysis/intervals_from_predictions.py` recomputes the main French contrasts and their
 95% tile-resampling intervals from `predictions/french_oof_predictions.csv` alone and compares them with
@@ -72,9 +96,9 @@ Each stage writes under `outputs/` and reuses a stored file when it is present; 
 - Primary classifier: histogram-based gradient boosting (learning rate 0.08, 31 leaves, L2 penalty 0.1, 60
   iterations, no early stopping, class weights inversely proportional to training frequency), at least 50 training
   segments per class, at most 2,500 per class, seed 20261210.
-- Macro-F1 is computed over the 22 primary level-2 classes. Intervals are 95% percentile intervals from 1,000 tile
-  resamples of the paired out-of-fold predictions (land users for the Czech table); they are conditional on the fitted
-  models.
+- French macro-F1 uses 22 evaluation classes. The primary analyses use 1,000 paired resamples of tiles
+  (land users for the Czech table). The individual-observation study uses 2,000 common tile draws, averaging
+  within-seed contrasts in each draw. These intervals condition on the fits and do not measure training variation.
 - Czech folds keep all records of one LPIS land user together; the evaluation is land-user-grouped, not field-
   independent.
 
